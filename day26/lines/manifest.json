@@ -1,0 +1,143 @@
+{
+ "level": "c2",
+ "day": 26,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day26-line001.mp3",
+   "sentence_id": "zh-c2-day26-s01",
+   "zh": "内心的宁静是这个时代最奢侈的东西。",
+   "pinyin": "Nèixīn de níngjìng shì zhège shídài zuì shēchǐ de dōngxī.",
+   "ar": "سكينة النفس أغلى حاجة في العصر ده",
+   "bytes": 29568
+  },
+  {
+   "line": 2,
+   "file": "day26-line002.mp3",
+   "sentence_id": "zh-c2-day26-s02",
+   "zh": "冥想帮助我们与自己的内心对话。",
+   "pinyin": "Míngxiǎng bāngzhù wǒmen yǔ zìjǐ de nèixīn duì huà.",
+   "ar": "التأمل بيساعدنا نحاور داخلنا",
+   "bytes": 29184
+  },
+  {
+   "line": 3,
+   "file": "day26-line003.mp3",
+   "sentence_id": "zh-c2-day26-s03",
+   "zh": "物质越丰富，精神越需要滋养。",
+   "pinyin": "Wùzhì yuè fēngfù, jīngshén yuè xūyào zīyǎng.",
+   "ar": "كل ما يزيد الغنى المادي، الروح بتحتاج تغذية أكتر",
+   "bytes": 28992
+  },
+  {
+   "line": 4,
+   "file": "day26-line004.mp3",
+   "sentence_id": "zh-c2-day26-s04",
+   "zh": "道家的无为并非无所作为，而是顺应自然。",
+   "pinyin": "Dàojiā de wúwéi bìngfēi wúsuǒ zuòwéi, érshì shùnyìng zìrán.",
+   "ar": "اللا فعل عند الطاويين مش ممنعملش حاجة، هو مسايرة الطبيعة",
+   "bytes": 42432
+  },
+  {
+   "line": 5,
+   "file": "day26-line005.mp3",
+   "sentence_id": "zh-c2-day26-s05",
+   "zh": "儒家的仁爱思想至今仍有现实意义。",
+   "pinyin": "Rújiā de rénài sīxiǎng zhìjīn réng yǒu xiànshí yìyì.",
+   "ar": "فكرة الإنسانية عند كونفوشيوس لسه ليها معنى النهارده",
+   "bytes": 33024
+  },
+  {
+   "line": 6,
+   "file": "day26-line006.mp3",
+   "sentence_id": "zh-c2-day26-s06",
+   "zh": "放下执念，才能获得真正的自由。",
+   "pinyin": "Fàngxià zhíniàn, cáinéng huòdé zhēnzhèng de zìyóu.",
+   "ar": "سيب التعلق، علشان تاخد الحرية الحقيقية",
+   "bytes": 26688
+  },
+  {
+   "line": 7,
+   "file": "day26-line007.mp3",
+   "sentence_id": "zh-c2-day26-s07",
+   "zh": "苦难是人生的老师，虽然学费昂贵。",
+   "pinyin": "Kǔnàn shì rénshēng de lǎoshī, suīrán xuéfèi ángguì.",
+   "ar": "المعاناة مدرس الحياة، بس مصاريفه غالية",
+   "bytes": 31104
+  },
+  {
+   "line": 8,
+   "file": "day26-line008.mp3",
+   "sentence_id": "zh-c2-day26-s08",
+   "zh": "知足常乐不是消极，而是一种境界。",
+   "pinyin": "Zhīzú chánglè bú shì xiāojí, érshì yì zhǒng jìngjiè.",
+   "ar": "الرضا مش سلبية، ده مستوى روحي",
+   "bytes": 31488
+  },
+  {
+   "line": 9,
+   "file": "day26-line009.mp3",
+   "sentence_id": "zh-c2-day26-s09",
+   "zh": "独处的时光是灵魂的养分。",
+   "pinyin": "Dúchǔ de shíguāng shì línghún de yǎngfèn.",
+   "ar": "وقت الوحدة غذا الروح",
+   "bytes": 24384
+  },
+  {
+   "line": 10,
+   "file": "day26-line010.mp3",
+   "sentence_id": "zh-c2-day26-s10",
+   "zh": "天人合一体现了中国哲学的最高智慧。",
+   "pinyin": "Tiānrén héyī tǐxiàn le Zhōngguó zhéxué de zuì gāo zhìhuì.",
+   "ar": "وحدة السما والإنسان أعلى حكمة في الفلسفة الصينية",
+   "bytes": 33408
+  },
+  {
+   "line": 11,
+   "file": "day26-line011.mp3",
+   "sentence_id": "zh-c2-day26-s11",
+   "zh": "生命的意义不在终点，而在沿途的风景。",
+   "pinyin": "Shēngmìng de yìyì bú zài zhōngdiǎn, ér zài yántú de fēngjǐng.",
+   "ar": "معنى الحياة مش في النهاية، في مناظر الطريق",
+   "bytes": 33792
+  },
+  {
+   "line": 12,
+   "file": "day26-line012.mp3",
+   "sentence_id": "zh-c2-day26-s12",
+   "zh": "死亡不是生命的对立面，而是生命的一部分。",
+   "pinyin": "Sǐwáng bú shì shēngmìng de duì lìmiàn, érshì shēngmìng de yí bùfèn.",
+   "ar": "الموت مش ضد الحياة، هو جزء منها",
+   "bytes": 33024
+  },
+  {
+   "line": 13,
+   "file": "day26-line013.mp3",
+   "sentence_id": "zh-c2-day26-s13",
+   "zh": "感恩之心是幸福的源泉。",
+   "pinyin": "Gǎnēn zhīxīn shì xìngfú de yuánquán.",
+   "ar": "الامتنان هو نبع السعادة",
+   "bytes": 26112
+  },
+  {
+   "line": 14,
+   "file": "day26-line014.mp3",
+   "sentence_id": "zh-c2-day26-s14",
+   "zh": "大道至简，返璞归真。",
+   "pinyin": "Dàdào zhìjiǎn, fǎnpú guīzhēn.",
+   "ar": "الحقيقة الكبيرة في البساطة والرجوع للأصل",
+   "bytes": 25344
+  },
+  {
+   "line": 15,
+   "file": "day26-line015.mp3",
+   "sentence_id": "zh-c2-day26-s15",
+   "zh": "宁静致远，淡泊明志。",
+   "pinyin": "Níngjìng zhìyuǎn, dànbó míngzhì.",
+   "ar": "الهدوء بيوصلك بعيد، والزهد بيوضح الهدف",
+   "bytes": 25344
+  }
+ ]
+}

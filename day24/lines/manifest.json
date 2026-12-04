@@ -1,0 +1,188 @@
+{
+ "level": "c2",
+ "day": 24,
+ "count": 20,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day24-line001.mp3",
+   "sentence_id": "zh-c2-day24-s01",
+   "zh": "欧麦尔，你觉得原谅别人真的对自己好吗？",
+   "pinyin": "Ōumàiěr, nǐ juéde yuánliàng biérén zhēn de duì zìjǐ hǎo ma?",
+   "ar": "عمر، إنت شايف إن مسامحة الناس فعلا بتنفعك إنت؟",
+   "bytes": 28992
+  },
+  {
+   "line": 2,
+   "file": "day24-line002.mp3",
+   "sentence_id": "zh-c2-day24-s02",
+   "zh": "我觉得是，原谅别人其实是放过自己。",
+   "pinyin": "Wǒ juéde shì, yuánliàng biérén qíshí shì fàngguò zìjǐ.",
+   "ar": "أنا شايف أيوه، مسامحة الناس في الحقيقة راحة لنفسك",
+   "bytes": 36672
+  },
+  {
+   "line": 3,
+   "file": "day24-line003.mp3",
+   "sentence_id": "zh-c2-day24-s03",
+   "zh": "可是有些伤害真的很难释怀。",
+   "pinyin": "Kěshì yǒuxiē shānghài zhēn de hěn nán shìhuái.",
+   "ar": "بس في جروح صعب جدا تتنسي",
+   "bytes": 25152
+  },
+  {
+   "line": 4,
+   "file": "day24-line004.mp3",
+   "sentence_id": "zh-c2-day24-s04",
+   "zh": "原谅不等于遗忘，也不等于认可伤害。",
+   "pinyin": "Yuánliàng bù děngyú yíwàng, yě bù děngyú rènkě shānghài.",
+   "ar": "المسامحة مش معناها النسيان ولا الموافقة على الأذى",
+   "bytes": 31104
+  },
+  {
+   "line": 5,
+   "file": "day24-line005.mp3",
+   "sentence_id": "zh-c2-day24-s05",
+   "zh": "那原谅到底是什么？",
+   "pinyin": "Nà yuánliàng dàodǐ shì shénme?",
+   "ar": "طيب المسامحة إيه بالظبط؟",
+   "bytes": 20544
+  },
+  {
+   "line": 6,
+   "file": "day24-line006.mp3",
+   "sentence_id": "zh-c2-day24-s06",
+   "zh": "是选择不再让过去的事情消耗现在的自己。",
+   "pinyin": "Shì xuǎnzé bú zài ràng guòqù de shìqíng xiāohào xiànzài de zìjǐ.",
+   "ar": "هي إنك تختار متخليش الماضي ياكل حاضرك",
+   "bytes": 33408
+  },
+  {
+   "line": 7,
+   "file": "day24-line007.mp3",
+   "sentence_id": "zh-c2-day24-s07",
+   "zh": "听起来容易，做起来难。",
+   "pinyin": "Tīng qǐlái róngyì, zuò qǐlái nán.",
+   "ar": "الكلام سهل، التطبيق صعب",
+   "bytes": 22272
+  },
+  {
+   "line": 8,
+   "file": "day24-line008.mp3",
+   "sentence_id": "zh-c2-day24-s08",
+   "zh": "确实，这需要时间，也需要勇气。",
+   "pinyin": "Quèshí, zhè xūyào shíjiān, yě xūyào yǒngqì.",
+   "ar": "فعلا، ده محتاج وقت وشجاعة",
+   "bytes": 28608
+  },
+  {
+   "line": 9,
+   "file": "day24-line009.mp3",
+   "sentence_id": "zh-c2-day24-s09",
+   "zh": "如果有人反复伤害你呢？也要原谅吗？",
+   "pinyin": "Rúguǒ yǒurén fǎnfù shānghài nǐ ne? Yě yào yuánliàng ma?",
+   "ar": "ولو في حد بيأذيك على طول؟ برضه أسامح؟",
+   "bytes": 27648
+  },
+  {
+   "line": 10,
+   "file": "day24-line010.mp3",
+   "sentence_id": "zh-c2-day24-s10",
+   "zh": "原谅他，但要远离他，这叫边界感。",
+   "pinyin": "Yuánliàng tā, dàn yào yuǎnlí tā, zhè jiào biānjiè gǎn.",
+   "ar": "سامحه، بس ابعد عنه، ودي اسمها الحدود",
+   "bytes": 36288
+  },
+  {
+   "line": 11,
+   "file": "day24-line011.mp3",
+   "sentence_id": "zh-c2-day24-s11",
+   "zh": "原谅和软弱之间的界限在哪里？",
+   "pinyin": "Yuánliàng hé ruǎnruò zhījiān de jièxiàn zài nǎlǐ?",
+   "ar": "الحد بين المسامحة والضعف فين؟",
+   "bytes": 27264
+  },
+  {
+   "line": 12,
+   "file": "day24-line012.mp3",
+   "sentence_id": "zh-c2-day24-s12",
+   "zh": "软弱是害怕冲突，原谅是主动放下，完全不同。",
+   "pinyin": "Ruǎnruò shì hàipà chōngtū, yuánliàng shì zhǔdòng fàngxià, wánquán bù tóng.",
+   "ar": "الضعف خوف من المواجهة، المسامحة اختيار إنك تسيب، مختلفين تماما",
+   "bytes": 46272
+  },
+  {
+   "line": 13,
+   "file": "day24-line013.mp3",
+   "sentence_id": "zh-c2-day24-s13",
+   "zh": "我曾经恨过一个人很多年，真的很累。",
+   "pinyin": "Wǒ céngjīng hèn guò yì ge rén hěn duōnián, zhēn de hěn lèi.",
+   "ar": "أنا كنت زعلان من حد سنين، وكان متعب فعلا",
+   "bytes": 31488
+  },
+  {
+   "line": 14,
+   "file": "day24-line014.mp3",
+   "sentence_id": "zh-c2-day24-s14",
+   "zh": "怨恨就像自己喝毒药，却指望对方难受。",
+   "pinyin": "Yuànhèn jiù xiàng zìjǐ hē dúyào, què zhǐwàng duì fāng nánshòu.",
+   "ar": "الحقد زي ما تشرب سم وتستنى التاني يتعب",
+   "bytes": 34368
+  },
+  {
+   "line": 15,
+   "file": "day24-line015.mp3",
+   "sentence_id": "zh-c2-day24-s15",
+   "zh": "哈哈，这个比喻太形象了。",
+   "pinyin": "Hāhā, zhège bǐ yù tài xíngxiàng le.",
+   "ar": "ههه، التشبيه ده في محله",
+   "bytes": 25152
+  },
+  {
+   "line": 16,
+   "file": "day24-line016.mp3",
+   "sentence_id": "zh-c2-day24-s16",
+   "zh": "后来我想通了，放手的那一刻，整个人都轻了。",
+   "pinyin": "Hòulái wǒ xiǎngtōng le, fàngshǒu de nàyīkè, zhěng ge rén dōu qīng le.",
+   "ar": "بعدها فهمت، لحظة ما سيبت، حسيت بخفة",
+   "bytes": 34368
+  },
+  {
+   "line": 17,
+   "file": "day24-line017.mp3",
+   "sentence_id": "zh-c2-day24-s17",
+   "zh": "那怎么才能学会放下呢？",
+   "pinyin": "Nà zěnme cáinéng xuéhuì fàngxià ne?",
+   "ar": "طيب أتعلم أسيب إزاي؟",
+   "bytes": 19968
+  },
+  {
+   "line": 18,
+   "file": "day24-line018.mp3",
+   "sentence_id": "zh-c2-day24-s18",
+   "zh": "试着理解对方也是普通人，也会犯错。",
+   "pinyin": "Shìzhe lǐjiě duì fāng yě shì pǔtōngrén, yě huì fàncuò.",
+   "ar": "حاول تفهم إن التاني إنسان عادي بيغلط",
+   "bytes": 33792
+  },
+  {
+   "line": 19,
+   "file": "day24-line019.mp3",
+   "sentence_id": "zh-c2-day24-s19",
+   "zh": "共情并不意味着认同他的行为。",
+   "pinyin": "Gòngqíng bìng bú yìwèizhe rèntóng tā de xíngwéi.",
+   "ar": "التعاطف مش معناه الموافقة على تصرفاته",
+   "bytes": 23808
+  },
+  {
+   "line": 20,
+   "file": "day24-line020.mp3",
+   "sentence_id": "zh-c2-day24-s20",
+   "zh": "对，理解是为了让自己解脱，不是为他开脱。",
+   "pinyin": "Duì, lǐjiě shì wèi le ràng zìjǐ jiětuō, bú shì wèi tā kāituō.",
+   "ar": "بالظبط، الفهم علشان تحرر نفسك مش تبرر هو",
+   "bytes": 39168
+  }
+ ]
+}

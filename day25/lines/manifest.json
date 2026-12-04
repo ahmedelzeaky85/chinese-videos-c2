@@ -1,0 +1,143 @@
+{
+ "level": "c2",
+ "day": 25,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day25-line001.mp3",
+   "sentence_id": "zh-c2-day25-s01",
+   "zh": "传统不是枷锁，而是根脉。",
+   "pinyin": "Chuántǒng bú shì jiāsuǒ, érshì gēnmài.",
+   "ar": "التقاليد مش قيد، دي الجذور",
+   "bytes": 24192
+  },
+  {
+   "line": 2,
+   "file": "day25-line002.mp3",
+   "sentence_id": "zh-c2-day25-s02",
+   "zh": "非物质文化遗产是民族精神的基因库。",
+   "pinyin": "Fēi wùzhì wénhuà yíchǎn shì mínzú jīngshén de jīyīnkù.",
+   "ar": "التراث غير المادي بنك جينات روح الأمة",
+   "bytes": 36864
+  },
+  {
+   "line": 3,
+   "file": "day25-line003.mp3",
+   "sentence_id": "zh-c2-day25-s03",
+   "zh": "节日的仪式感凝聚着家族的情感。",
+   "pinyin": "Jiérì de yíshì gǎn níngjù zhe jiāzú de qínggǎn.",
+   "ar": "طقوس الأعياد بتجمع مشاعر العايلة",
+   "bytes": 28608
+  },
+  {
+   "line": 4,
+   "file": "day25-line004.mp3",
+   "sentence_id": "zh-c2-day25-s04",
+   "zh": "传统手工艺的传承面临着后继乏人的困境。",
+   "pinyin": "Chuántǒng shǒugōngyì de chuánchéng miànlín zhe hòujì fárén de kùnjìng.",
+   "ar": "توارث الحرف اليدوية بيواجه أزمة قلة الورثة",
+   "bytes": 34944
+  },
+  {
+   "line": 5,
+   "file": "day25-line005.mp3",
+   "sentence_id": "zh-c2-day25-s05",
+   "zh": "保护传统不是拒绝现代，而是留住根。",
+   "pinyin": "Bǎohù chuántǒng bú shì jùjué xiàndài, érshì liúzhù gēn.",
+   "ar": "حماية التراث مش رفض للحداثة، هو تمسك بالجذور",
+   "bytes": 31872
+  },
+  {
+   "line": 6,
+   "file": "day25-line006.mp3",
+   "sentence_id": "zh-c2-day25-s06",
+   "zh": "方言童谣是童年最美的记忆。",
+   "pinyin": "Fāngyán tóngyáo shì tóngnián zuì měi de jìyì.",
+   "ar": "أغاني الأطفال باللهجة أحلى ذكريات الطفولة",
+   "bytes": 28992
+  },
+  {
+   "line": 7,
+   "file": "day25-line007.mp3",
+   "sentence_id": "zh-c2-day25-s07",
+   "zh": "老手艺人的坚守本身就是一种文化遗产。",
+   "pinyin": "Lǎo shǒuyìrén de jiānshǒu běnshēn jiùshì yì zhǒng wénhuà yíchǎn.",
+   "ar": "تمسك الحرفي الكبير بمهنته هو في حد ذاته تراث",
+   "bytes": 35712
+  },
+  {
+   "line": 8,
+   "file": "day25-line008.mp3",
+   "sentence_id": "zh-c2-day25-s08",
+   "zh": "传统节日的商业化让人喜忧参半。",
+   "pinyin": "Chuántǒng jiérì de shāngyèhuà ràng rén xǐyōu cānbàn.",
+   "ar": "تجارية الأعياد التقليدية حاجة تفرح وتقلق",
+   "bytes": 30912
+  },
+  {
+   "line": 9,
+   "file": "day25-line009.mp3",
+   "sentence_id": "zh-c2-day25-s09",
+   "zh": "家风是一个家庭最宝贵的传承。",
+   "pinyin": "Jiāfēng shì yì ge jiātíng zuì bǎoguì de chuánchéng.",
+   "ar": "أخلاق البيت أغلى حاجة بتتورث في العايلة",
+   "bytes": 26112
+  },
+  {
+   "line": 10,
+   "file": "day25-line010.mp3",
+   "sentence_id": "zh-c2-day25-s10",
+   "zh": "传统医学的智慧值得现代人重新审视。",
+   "pinyin": "Chuántǒng yīxué de zhìhuì zhíde xiàndàirén chóngxīn shěnshì.",
+   "ar": "حكمة الطب التقليدي تستاهل نظرة جديدة من العصر الحديث",
+   "bytes": 33024
+  },
+  {
+   "line": 11,
+   "file": "day25-line011.mp3",
+   "sentence_id": "zh-c2-day25-s11",
+   "zh": "民俗活动是社区凝聚力的黏合剂。",
+   "pinyin": "Mínsú huódòng shì shèqū níngjùlì de niánhéjì.",
+   "ar": "الأنشطة الشعبية غراء تماسك المجتمع",
+   "bytes": 29952
+  },
+  {
+   "line": 12,
+   "file": "day25-line012.mp3",
+   "sentence_id": "zh-c2-day25-s12",
+   "zh": "古籍的数字化让千年文明触手可及。",
+   "pinyin": "Gǔjí de shùzìhuà ràng qiānnián wénmíng chùshǒu kějí.",
+   "ar": "رقمنة المخطوطات خلت حضارة آلاف السنين في متناول الإيد",
+   "bytes": 33984
+  },
+  {
+   "line": 13,
+   "file": "day25-line013.mp3",
+   "sentence_id": "zh-c2-day25-s13",
+   "zh": "传统建筑里住着中国人的乡愁。",
+   "pinyin": "Chuántǒng jiànzhù lǐ zhù zhe Zhōngguó rén de xiāngchóu.",
+   "ar": "في المباني التقليدية ساكن حنين الصينيين",
+   "bytes": 30912
+  },
+  {
+   "line": 14,
+   "file": "day25-line014.mp3",
+   "sentence_id": "zh-c2-day25-s14",
+   "zh": "创新是传统文化最好的传承方式。",
+   "pinyin": "Chuàngxīn shì chuántǒng wénhuà zuìhǎo de chuánchéng fāngshì.",
+   "ar": "الابتكار أحسن طريقة لتوارث الثقافة التقليدية",
+   "bytes": 35328
+  },
+  {
+   "line": 15,
+   "file": "day25-line015.mp3",
+   "sentence_id": "zh-c2-day25-s15",
+   "zh": "没有传统的民族是没有未来的。",
+   "pinyin": "Méiyǒu chuántǒng de mínzú shì méiyǒu wèilái de.",
+   "ar": "أمة من غير تراث أمة من غير مستقبل",
+   "bytes": 26304
+  }
+ ]
+}
