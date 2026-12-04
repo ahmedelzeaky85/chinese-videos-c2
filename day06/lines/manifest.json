@@ -1,0 +1,188 @@
+{
+ "level": "c2",
+ "day": 6,
+ "count": 20,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day06-line001.mp3",
+   "sentence_id": "zh-c2-day06-s01",
+   "zh": "欧麦尔，选词真的有那么重要吗？",
+   "pinyin": "Ōumàiěr, xuǎncí zhēn de yǒu nàme zhòngyào ma?",
+   "ar": "عمر، اختيار الكلمات مهم للدرجة دي فعلا؟",
+   "bytes": 31872
+  },
+  {
+   "line": 2,
+   "file": "day06-line002.mp3",
+   "sentence_id": "zh-c2-day06-s02",
+   "zh": "当然，一词之差，谬以千里。",
+   "pinyin": "Dāngrán, yì cí zhī chà, miùyǐ qiānlǐ.",
+   "ar": "أكيد، حرف واحد ممكن يبعدك آلاف الأميال عن الصواب",
+   "bytes": 31872
+  },
+  {
+   "line": 3,
+   "file": "day06-line003.mp3",
+   "sentence_id": "zh-c2-day06-s03",
+   "zh": "可是我觉得只要意思到了就行。",
+   "pinyin": "Kěshì wǒ juéde zhǐyào yìsi dào le jiù xíng.",
+   "ar": "بس أنا شايف طالما المعنى وصل يكفي",
+   "bytes": 23424
+  },
+  {
+   "line": 4,
+   "file": "day06-line004.mp3",
+   "sentence_id": "zh-c2-day06-s04",
+   "zh": "意思到了只是及格线，精准才是功夫。",
+   "pinyin": "Yìsi dào le zhǐshì jígéxiàn, jīngzhǔn cái shì gōngfu.",
+   "ar": "وصول المعنى ده حد النجاح بس، الدقة هي الحرفة",
+   "bytes": 33792
+  },
+  {
+   "line": 5,
+   "file": "day06-line005.mp3",
+   "sentence_id": "zh-c2-day06-s05",
+   "zh": "举个例子听听？",
+   "pinyin": "Jǔ ge lìzi tīngtīng?",
+   "ar": "اديني مثال كده؟",
+   "bytes": 13248
+  },
+  {
+   "line": 6,
+   "file": "day06-line006.mp3",
+   "sentence_id": "zh-c2-day06-s06",
+   "zh": "比如说，「纠正」和「改正」，用错了分量就不一样。",
+   "pinyin": "Bǐ rúshuō, 「 jiūzhèng 」 hé 「 gǎizhèng 」, yòngcuò le fènliàng jiù bù yíyàng.",
+   "ar": "مثلا، كلمة تصحيح وكلمة تعديل، لو اتبدلوا الوزن بيختلف",
+   "bytes": 40704
+  },
+  {
+   "line": 7,
+   "file": "day06-line007.mp3",
+   "sentence_id": "zh-c2-day06-s07",
+   "zh": "嗯，前者更正式，后者更口语化。",
+   "pinyin": "Ń, qiánzhě gèng zhèngshì, hòuzhě gèng kǒuyǔhuà.",
+   "ar": "آه، الأولى أكتر رسمية والتانية أقرب للعامية",
+   "bytes": 30912
+  },
+  {
+   "line": 8,
+   "file": "day06-line008.mp3",
+   "sentence_id": "zh-c2-day06-s08",
+   "zh": "对，场合不同，用词的分寸就不同。",
+   "pinyin": "Duì, chǎnghé bù tóng, yòngcí de fēncùn jiù bù tóng.",
+   "ar": "بالظبط، كل موقف ليه ميزان كلماته",
+   "bytes": 29184
+  },
+  {
+   "line": 9,
+   "file": "day06-line009.mp3",
+   "sentence_id": "zh-c2-day06-s09",
+   "zh": "那写邮件的时候要注意什么？",
+   "pinyin": "Nàxiě yóujiàn de shíhòu yào zhùyì shénme?",
+   "ar": "طيب وأنا بكتب إيميل أنتبه لإيه؟",
+   "bytes": 24192
+  },
+  {
+   "line": 10,
+   "file": "day06-line010.mp3",
+   "sentence_id": "zh-c2-day06-s10",
+   "zh": "避免模糊其辞，一句话只表达一个意思。",
+   "pinyin": "Bìmiǎn móhú qící, yí jù huà zhǐ biǎodá yì ge yìsi.",
+   "ar": "ابعد عن الكلام المبهم، كل جملة ليها معنى واحد",
+   "bytes": 35328
+  },
+  {
+   "line": 11,
+   "file": "day06-line011.mp3",
+   "sentence_id": "zh-c2-day06-s11",
+   "zh": "我有时候怕太直接会冒犯别人。",
+   "pinyin": "Wǒ yǒushíhòu pà tài zhíjiē huì màofàn biérén.",
+   "ar": "أنا ساعات بخاف الصراحة الزيادة تزعل الناس",
+   "bytes": 31488
+  },
+  {
+   "line": 12,
+   "file": "day06-line012.mp3",
+   "sentence_id": "zh-c2-day06-s12",
+   "zh": "那就用委婉语，但委婉不等于含糊。",
+   "pinyin": "Nà jiù yòng wěiwǎn yǔ, dàn wěiwǎn bù děngyú hánhú.",
+   "ar": "يبقى استخدم التلطيف، بس التلطيف مش معناه الغموض",
+   "bytes": 28992
+  },
+  {
+   "line": 13,
+   "file": "day06-line013.mp3",
+   "sentence_id": "zh-c2-day06-s13",
+   "zh": "比如呢？",
+   "pinyin": "Bǐrú ne?",
+   "ar": "زي إيه مثلا؟",
+   "bytes": 8832
+  },
+  {
+   "line": 14,
+   "file": "day06-line014.mp3",
+   "sentence_id": "zh-c2-day06-s14",
+   "zh": "不说「你错了」，而说「这个地方值得再斟酌一下」。",
+   "pinyin": "Bù shuō 「 nǐ cuò le 」, ér shuō 「 zhège dìfāng zhíde zài zhēnzhuó yíxià 」.",
+   "ar": "ماتقولش إنت غلطان، قول المكان ده يستاهل مراجعة تانية",
+   "bytes": 42624
+  },
+  {
+   "line": 15,
+   "file": "day06-line015.mp3",
+   "sentence_id": "zh-c2-day06-s15",
+   "zh": "听起来确实舒服多了。",
+   "pinyin": "Tīng qǐlái quèshí shūfú duō le.",
+   "ar": "فعلا بتسمع أريح بكتير",
+   "bytes": 18432
+  },
+  {
+   "line": 16,
+   "file": "day06-line016.mp3",
+   "sentence_id": "zh-c2-day06-s16",
+   "zh": "语言的功力就体现在这些细微之处。",
+   "pinyin": "Yǔyán de gōnglì jiù tǐxiàn zài zhèxiē xìwēi zhī chù.",
+   "ar": "حرفة اللغة بتبان في التفاصيل الدقيقة دي",
+   "bytes": 24768
+  },
+  {
+   "line": 17,
+   "file": "day06-line017.mp3",
+   "sentence_id": "zh-c2-day06-s17",
+   "zh": "看来我得重新检查一遍我的报告。",
+   "pinyin": "Kànlái wǒ de chóngxīn jiǎnchá yí biàn wǒ de bàogào.",
+   "ar": "يبقى لازم أراجع التقرير بتاعي من الأول",
+   "bytes": 22848
+  },
+  {
+   "line": 18,
+   "file": "day06-line018.mp3",
+   "sentence_id": "zh-c2-day06-s18",
+   "zh": "尤其是形容词，能删的就删掉。",
+   "pinyin": "Yóuqí shì xíngróngcí, néng shān de jiù shāndiào.",
+   "ar": "بالذات الصفات، اللي ينفع يتمسح امسحه",
+   "bytes": 28224
+  },
+  {
+   "line": 19,
+   "file": "day06-line019.mp3",
+   "sentence_id": "zh-c2-day06-s19",
+   "zh": "为什么？形容词不是让文章更生动吗？",
+   "pinyin": "Wèishénme? Xíngróngcí bú shì ràng wénzhāng gèng shēngdòng ma?",
+   "ar": "ليه؟ الصفات مش بتخلي الكلام أحلى؟",
+   "bytes": 33984
+  },
+  {
+   "line": 20,
+   "file": "day06-line020.mp3",
+   "sentence_id": "zh-c2-day06-s20",
+   "zh": "过多的修饰反而会稀释表达的力度。",
+   "pinyin": "Guòduō de xiūshì fǎnér huì xīshì biǎodá de lìdù.",
+   "ar": "الحشو الكتير بيخفف قوة التعبير",
+   "bytes": 31104
+  }
+ ]
+}

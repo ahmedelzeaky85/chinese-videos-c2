@@ -1,0 +1,143 @@
+{
+ "level": "c2",
+ "day": 8,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day08-line001.mp3",
+   "sentence_id": "zh-c2-day08-s01",
+   "zh": "良药苦口利于病，忠言逆耳利于行。",
+   "pinyin": "Liángyàokǔkǒulìyúbìng, zhōngyánnìěrlìyúxíng.",
+   "ar": "الدوا المر بينفع، والنصيحة الصادقة بتوجع بس بتفيد",
+   "bytes": 38784
+  },
+  {
+   "line": 2,
+   "file": "day08-line002.mp3",
+   "sentence_id": "zh-c2-day08-s02",
+   "zh": "冰冻三尺，非一日之寒。",
+   "pinyin": "Bīngdòng sānchǐ, fēiyīrìzhīhán.",
+   "ar": "التلج السميك مش بيتكون في يوم واحد",
+   "bytes": 28224
+  },
+  {
+   "line": 3,
+   "file": "day08-line003.mp3",
+   "sentence_id": "zh-c2-day08-s03",
+   "zh": "塞翁失马，焉知非福。",
+   "pinyin": "Sāiwēng shīmǎ, yānzhī fēifú.",
+   "ar": "اللي راكب حصانه ضاع، مين يدري لعلها خيرة",
+   "bytes": 23232
+  },
+  {
+   "line": 4,
+   "file": "day08-line004.mp3",
+   "sentence_id": "zh-c2-day08-s04",
+   "zh": "滴水穿石，贵在坚持。",
+   "pinyin": "Dīshuǐ chuānshí, guìzài jiānchí.",
+   "ar": "نقطة المية بتخرب الحجر، السر في المواظبة",
+   "bytes": 25152
+  },
+  {
+   "line": 5,
+   "file": "day08-line005.mp3",
+   "sentence_id": "zh-c2-day08-s05",
+   "zh": "近朱者赤，近墨者黑。",
+   "pinyin": "Jìnzhū zhěchì, jìnmò zhěhēi.",
+   "ar": "اللي يقرب من الأحمر يحمر، واللي يقرب من الأسود يسود",
+   "bytes": 26688
+  },
+  {
+   "line": 6,
+   "file": "day08-line006.mp3",
+   "sentence_id": "zh-c2-day08-s06",
+   "zh": "机不可失，时不再来。",
+   "pinyin": "Jībù kěshī, shíbù zàilái.",
+   "ar": "الفرصة لما تروح مش بترجع",
+   "bytes": 22464
+  },
+  {
+   "line": 7,
+   "file": "day08-line007.mp3",
+   "sentence_id": "zh-c2-day08-s07",
+   "zh": "人无远虑，必有近忧。",
+   "pinyin": "Rénwú yuǎnlǜ, bìyǒu jìnyōu.",
+   "ar": "اللي مبيفكرش لبعيد، هموم القريب هتلاقيه",
+   "bytes": 25728
+  },
+  {
+   "line": 8,
+   "file": "day08-line008.mp3",
+   "sentence_id": "zh-c2-day08-s08",
+   "zh": "三人行，必有我师。",
+   "pinyin": "Sānrénxíng, bìyǒu wǒshī.",
+   "ar": "في أي تلاتة، لازم في واحد أتعلم منه",
+   "bytes": 21888
+  },
+  {
+   "line": 9,
+   "file": "day08-line009.mp3",
+   "sentence_id": "zh-c2-day08-s09",
+   "zh": "欲速则不达。",
+   "pinyin": "Yùsùzébùdá.",
+   "ar": "اللي يستعجل مش هيوصل",
+   "bytes": 18048
+  },
+  {
+   "line": 10,
+   "file": "day08-line010.mp3",
+   "sentence_id": "zh-c2-day08-s10",
+   "zh": "吃一堑，长一智。",
+   "pinyin": "Chī yīqiàn, zhǎngyīzhì.",
+   "ar": "كل كبوة بتزودك عقل",
+   "bytes": 16704
+  },
+  {
+   "line": 11,
+   "file": "day08-line011.mp3",
+   "sentence_id": "zh-c2-day08-s11",
+   "zh": "千里之行，始于足下。",
+   "pinyin": "Qiānlǐ zhī xíng, shǐ yú zúxià.",
+   "ar": "رحلة الألف ميل بتبدأ بخطوة",
+   "bytes": 23424
+  },
+  {
+   "line": 12,
+   "file": "day08-line012.mp3",
+   "sentence_id": "zh-c2-day08-s12",
+   "zh": "言必信，行必果。",
+   "pinyin": "Yánbìxìn, xíngbìguǒ.",
+   "ar": "قولك لازم يتصدق، وفعلك لازم يتم",
+   "bytes": 19968
+  },
+  {
+   "line": 13,
+   "file": "day08-line013.mp3",
+   "sentence_id": "zh-c2-day08-s13",
+   "zh": "温故而知新，可以为师矣。",
+   "pinyin": "Wēngùérzhīxīn, kěyǐ wèishī yǐ.",
+   "ar": "اللي يراجع القديم يفهم الجديد، وده يقدر يعلم غيره",
+   "bytes": 25728
+  },
+  {
+   "line": 14,
+   "file": "day08-line014.mp3",
+   "sentence_id": "zh-c2-day08-s14",
+   "zh": "己所不欲，勿施于人。",
+   "pinyin": "Jǐsuǒ bùyù, wùshī yúrén.",
+   "ar": "اللي مترضاهوش لنفسك، متعملهوش لغيرك",
+   "bytes": 25152
+  },
+  {
+   "line": 15,
+   "file": "day08-line015.mp3",
+   "sentence_id": "zh-c2-day08-s15",
+   "zh": "路漫漫其修远兮，吾将上下而求索。",
+   "pinyin": "Lùmànmànqíxiūyuǎnxī, wújiāngshàngxiàérqiúsuǒ.",
+   "ar": "الطريق طويل وبعيد، وهفضل أدور وأبحث فوق وتحت",
+   "bytes": 42048
+  }
+ ]
+}

@@ -1,0 +1,143 @@
+{
+ "level": "c2",
+ "day": 9,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day09-line001.mp3",
+   "sentence_id": "zh-c2-day09-s01",
+   "zh": "《红楼梦》是中国古典小说的巅峰之作。",
+   "pinyin": "《 hónglóumèng 》 shì Zhōngguó gǔdiǎn xiǎoshuō de diānfēng zhīzuò.",
+   "ar": "حلم القصر الأحمر قمة الرواية الصينية الكلاسيكية",
+   "bytes": 31488
+  },
+  {
+   "line": 2,
+   "file": "day09-line002.mp3",
+   "sentence_id": "zh-c2-day09-s02",
+   "zh": "李白的诗豪放飘逸，被誉为诗仙。",
+   "pinyin": "Lǐbái de shī háofàng piāoyì, bèiyùwéi shīxiān.",
+   "ar": "شعر لي باي حر وجريء، ولقبوه بجنّي الشعر",
+   "bytes": 33024
+  },
+  {
+   "line": 3,
+   "file": "day09-line003.mp3",
+   "sentence_id": "zh-c2-day09-s03",
+   "zh": "杜甫的诗沉郁顿挫，反映了民间疾苦。",
+   "pinyin": "Dùfǔ de shī chényù dùncuò, fǎnyìng le mínjiān jíkǔ.",
+   "ar": "شعر دو فو عميق ومؤثر، بيعكس معاناة الناس",
+   "bytes": 38208
+  },
+  {
+   "line": 4,
+   "file": "day09-line004.mp3",
+   "sentence_id": "zh-c2-day09-s04",
+   "zh": "《西游记》以神话的形式寄托了人们的理想。",
+   "pinyin": "《 xīyóujì 》 yǐ shénhuà de xíngshì jìtuō le rénmen de lǐxiǎng.",
+   "ar": "رحلة للغرب عبرت عن أحلام الناس في قالب أسطوري",
+   "bytes": 35328
+  },
+  {
+   "line": 5,
+   "file": "day09-line005.mp3",
+   "sentence_id": "zh-c2-day09-s05",
+   "zh": "读《论语》，如听一位智者在耳边教诲。",
+   "pinyin": "Dú 《 lúnyǔ 》, rú tīng yí wèi zhìzhě zài ěrbiān jiàohuì.",
+   "ar": "قراية محاورات كونفوشيوس زي سماع حكيم بيوعظك",
+   "bytes": 32832
+  },
+  {
+   "line": 6,
+   "file": "day09-line006.mp3",
+   "sentence_id": "zh-c2-day09-s06",
+   "zh": "《三国演义》塑造了众多栩栩如生的英雄形象。",
+   "pinyin": "《 sānguó yǎnyì 》 sùzào le zhòngduō xǔxǔ rúshēng de yīngxióng xíngxiàng.",
+   "ar": "ملحمة الممالك التلاتة رسمت أبطال كأنهم أحياء",
+   "bytes": 36864
+  },
+  {
+   "line": 7,
+   "file": "day09-line007.mp3",
+   "sentence_id": "zh-c2-day09-s07",
+   "zh": "苏轼的词既有豪情，又有柔情。",
+   "pinyin": "Sūshì de cí jìyǒu háoqíng, yòu yǒu róuqíng.",
+   "ar": "قصايد سو شي فيها فخر وفيها رقة",
+   "bytes": 30144
+  },
+  {
+   "line": 8,
+   "file": "day09-line008.mp3",
+   "sentence_id": "zh-c2-day09-s08",
+   "zh": "《水浒传》歌颂了草莽英雄的义气。",
+   "pinyin": "《 shuǐhǔzhuàn 》 gēsòng le cǎomǎng yīngxióng de yìqì.",
+   "ar": "أبطال المستنقع غنت لوفاء الفرسان البسطا",
+   "bytes": 27648
+  },
+  {
+   "line": 9,
+   "file": "day09-line009.mp3",
+   "sentence_id": "zh-c2-day09-s09",
+   "zh": "文言文虽然简练，但内涵丰富。",
+   "pinyin": "Wényánwén suīrán jiǎnliàn, dàn nèihán fēngfù.",
+   "ar": "الصينية الكلاسيكية مختصرة بس مليانة معاني",
+   "bytes": 27264
+  },
+  {
+   "line": 10,
+   "file": "day09-line010.mp3",
+   "sentence_id": "zh-c2-day09-s10",
+   "zh": "古典文学的现代价值在于启迪人心。",
+   "pinyin": "Gǔdiǎn wénxué de xiàndài jiàzhí zài yú qǐdí rénxīn.",
+   "ar": "قيمة الأدب الكلاسيكي النهارده في إنه بيفتح العقل",
+   "bytes": 32832
+  },
+  {
+   "line": 11,
+   "file": "day09-line011.mp3",
+   "sentence_id": "zh-c2-day09-s11",
+   "zh": "屈原的《离骚》抒发了忧国忧民的情怀。",
+   "pinyin": "Qūyuán de 《 lísāo 》 shūfā le yōuguó yōumín de qínghuái.",
+   "ar": "قصيدة لي ساو لكيو يوان عبرت عن حزنه على بلده وشعبه",
+   "bytes": 30528
+  },
+  {
+   "line": 12,
+   "file": "day09-line012.mp3",
+   "sentence_id": "zh-c2-day09-s12",
+   "zh": "《诗经》是中国诗歌的源头。",
+   "pinyin": "《 shījīng 》 shì Zhōngguó shīgē de yuántóu.",
+   "ar": "كتاب الأغاني هو منبع الشعر الصيني",
+   "bytes": 25728
+  },
+  {
+   "line": 13,
+   "file": "day09-line013.mp3",
+   "sentence_id": "zh-c2-day09-s13",
+   "zh": "司马迁忍辱负重，写成了《史记》。",
+   "pinyin": "Sīmǎqiān rěnrǔ fùzhòng, xiěchéng le 《 shǐjì 》.",
+   "ar": "سيما تشيان تحمل الإهانة وكتب سجلات المؤرخ العظيم",
+   "bytes": 28224
+  },
+  {
+   "line": 14,
+   "file": "day09-line014.mp3",
+   "sentence_id": "zh-c2-day09-s14",
+   "zh": "陶渊明的田园诗让人心生向往。",
+   "pinyin": "Táoyuānmíng de tiányuánshī ràng rénxīn shēng xiàngwǎng.",
+   "ar": "شعر تاو يوان مينج الريفي بيخليك تتمنى العيشة دي",
+   "bytes": 30144
+  },
+  {
+   "line": 15,
+   "file": "day09-line015.mp3",
+   "sentence_id": "zh-c2-day09-s15",
+   "zh": "经典常读常新，每次都有新的感悟。",
+   "pinyin": "Jīngdiǎn chángdú chángxīn, měi cì dōu yǒu xīn de gǎnwù.",
+   "ar": "الكلاسيكيات كل ما تقراها تكتشف فيها جديد",
+   "bytes": 32832
+  }
+ ]
+}

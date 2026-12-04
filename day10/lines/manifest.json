@@ -1,0 +1,143 @@
+{
+ "level": "c2",
+ "day": 10,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day10-line001.mp3",
+   "sentence_id": "zh-c2-day10-s01",
+   "zh": "全球供应链的重组正在改变国际贸易格局。",
+   "pinyin": "Quánqiú gōngyìngliàn de chóngzǔ zhèngzài gǎibiàn guójì màoyì géjú.",
+   "ar": "إعادة تشكيل سلاسل الإمداد العالمية بتغير خريطة التجارة الدولية",
+   "bytes": 31872
+  },
+  {
+   "line": 2,
+   "file": "day10-line002.mp3",
+   "sentence_id": "zh-c2-day10-s02",
+   "zh": "新兴经济体在全球经济中的地位日益上升。",
+   "pinyin": "Xīnxīng jīngjìtǐ zài quánqiú jīngjì zhōng de dìwèi rìyì shàngshēng.",
+   "ar": "الاقتصادات الناشئة مكانتها في الاقتصاد العالمي بترتفع",
+   "bytes": 34752
+  },
+  {
+   "line": 3,
+   "file": "day10-line003.mp3",
+   "sentence_id": "zh-c2-day10-s03",
+   "zh": "债务危机是悬在一些国家头上的达摩克利斯之剑。",
+   "pinyin": "Zhàiwù wēijī shì xuán zài yìxiē guójiā tóushàng de dámó kèlìsī zhījiàn.",
+   "ar": "أزمة الديون سيف معلق على رقاب بعض الدول",
+   "bytes": 36672
+  },
+  {
+   "line": 4,
+   "file": "day10-line004.mp3",
+   "sentence_id": "zh-c2-day10-s04",
+   "zh": "全球通胀的蔓延考验着各国央行的智慧。",
+   "pinyin": "Quánqiú tōngzhàng de mànyán kǎoyàn zhe gèguó yāngháng de zhìhuì.",
+   "ar": "انتشار التضخم العالمي بيختبر حكمة البنوك المركزية",
+   "bytes": 31488
+  },
+  {
+   "line": 5,
+   "file": "day10-line005.mp3",
+   "sentence_id": "zh-c2-day10-s05",
+   "zh": "贸易保护主义的抬头不利于世界经济的复苏。",
+   "pinyin": "Màoyì bǎohù zhǔyì de táitóu bú lìyú shìjiè jīngjì de fùsū.",
+   "ar": "صعود الحمائية مش بيساعد تعافي الاقتصاد العالمي",
+   "bytes": 36288
+  },
+  {
+   "line": 6,
+   "file": "day10-line006.mp3",
+   "sentence_id": "zh-c2-day10-s06",
+   "zh": "能源价格的波动牵动着全球经济的神经。",
+   "pinyin": "Néngyuán jiàgé de bōdòng qiāndòng zhe quánqiú jīngjì de shénjīng.",
+   "ar": "تقلب أسعار الطاقة بيهز أعصاب الاقتصاد العالمي",
+   "bytes": 31488
+  },
+  {
+   "line": 7,
+   "file": "day10-line007.mp3",
+   "sentence_id": "zh-c2-day10-s07",
+   "zh": "数字货币正在重塑国际金融体系。",
+   "pinyin": "Shùzì huòbì zhèngzài zhòngsù guójì jīnróng tǐxì.",
+   "ar": "العملات الرقمية بتعيد تشكيل النظام المالي الدولي",
+   "bytes": 29568
+  },
+  {
+   "line": 8,
+   "file": "day10-line008.mp3",
+   "sentence_id": "zh-c2-day10-s08",
+   "zh": "经济制裁是把双刃剑，伤人亦伤己。",
+   "pinyin": "Jīngjì zhìcái shì bǎ shuāngrènjiàn, shāngrén yì shāngjǐ.",
+   "ar": "العقوبات الاقتصادية سيف ذو حدين",
+   "bytes": 32832
+  },
+  {
+   "line": 9,
+   "file": "day10-line009.mp3",
+   "sentence_id": "zh-c2-day10-s09",
+   "zh": "区域经济一体化为全球贸易注入了新动力。",
+   "pinyin": "Qūyù jīngjì yì tǐhuà wèi quánqiú màoyì zhùrù le xīndònglì.",
+   "ar": "التكامل الإقليمي ضخ دم جديد في التجارة العالمية",
+   "bytes": 34944
+  },
+  {
+   "line": 10,
+   "file": "day10-line010.mp3",
+   "sentence_id": "zh-c2-day10-s10",
+   "zh": "技术壁垒正在成为国际贸易竞争的新焦点。",
+   "pinyin": "Jìshù bìlěi zhèngzài chéngwéi guójì màoyì jìngzhēng de xīn jiāodiǎn.",
+   "ar": "الحواجز التقنية بقت ساحة المنافسة التجارية الجديدة",
+   "bytes": 32064
+  },
+  {
+   "line": 11,
+   "file": "day10-line011.mp3",
+   "sentence_id": "zh-c2-day10-s11",
+   "zh": "全球贫富差距的扩大令人担忧。",
+   "pinyin": "Quánqiú pínfù chājù de kuòdà lìngrén dānyōu.",
+   "ar": "اتساع فجوة الغنى والفقر عالميا مقلق",
+   "bytes": 26304
+  },
+  {
+   "line": 12,
+   "file": "day10-line012.mp3",
+   "sentence_id": "zh-c2-day10-s12",
+   "zh": "粮食安全是全球经济稳定的重要基石。",
+   "pinyin": "Liángshí ānquán shì quánqiú jīngjì wěndìng de zhòngyào jīshí.",
+   "ar": "الأمن الغذائي حجر أساس لاستقرار الاقتصاد العالمي",
+   "bytes": 34752
+  },
+  {
+   "line": 13,
+   "file": "day10-line013.mp3",
+   "sentence_id": "zh-c2-day10-s13",
+   "zh": "国际货币基金组织在危机中扮演着救火队的角色。",
+   "pinyin": "Guójì huòbì jījīn zǔzhī zài wēijī zhōng bànyǎnzhe jiùhuǒduì de juésè.",
+   "ar": "صندوق النقد الدولي بيلعب دور المطافي وقت الأزمات",
+   "bytes": 35904
+  },
+  {
+   "line": 14,
+   "file": "day10-line014.mp3",
+   "sentence_id": "zh-c2-day10-s14",
+   "zh": "去全球化还是再全球化，各国争论不休。",
+   "pinyin": "Qù quánqiúhuà háishì zài quánqiúhuà, gèguó zhēnglùn bùxiū.",
+   "ar": "تفكيك العولمة ولا إعادتها، الدول لسه بتتجادل",
+   "bytes": 36288
+  },
+  {
+   "line": 15,
+   "file": "day10-line015.mp3",
+   "sentence_id": "zh-c2-day10-s15",
+   "zh": "绿色经济将成为下一轮全球竞争的制高点。",
+   "pinyin": "Lǜsè jīngjì jiāng chéngwéi xià yì lún quánqiú jìngzhēng de zhìgāodiǎn.",
+   "ar": "الاقتصاد الأخضر هيبقى قمة المنافسة العالمية الجاية",
+   "bytes": 34944
+  }
+ ]
+}
