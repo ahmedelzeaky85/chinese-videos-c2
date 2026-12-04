@@ -1,0 +1,143 @@
+{
+ "level": "c2",
+ "day": 11,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day11-line001.mp3",
+   "sentence_id": "zh-c2-day11-s01",
+   "zh": "正义不仅要实现，还要以看得见的方式实现。",
+   "pinyin": "Zhèngyì bù jǐn yào shíxiàn, hái yào yǐ kàn dejiàn de fāngshì shíxiàn.",
+   "ar": "العدالة مش بس لازم تتحقق، لازم تبان وهي بتتحقق",
+   "bytes": 33792
+  },
+  {
+   "line": 2,
+   "file": "day11-line002.mp3",
+   "sentence_id": "zh-c2-day11-s02",
+   "zh": "程序正义是实体正义的保障。",
+   "pinyin": "Chéngxù zhèngyì shì shítǐ zhèngyì de bǎozhàng.",
+   "ar": "عدالة الإجراءات هي ضمان عدالة النتايج",
+   "bytes": 25728
+  },
+  {
+   "line": 3,
+   "file": "day11-line003.mp3",
+   "sentence_id": "zh-c2-day11-s03",
+   "zh": "法律面前人人平等，这是法治的基本原则。",
+   "pinyin": "Fǎlǜ miànqián rénrén píngděng, zhèshì fǎzhì de jīběn yuánzé.",
+   "ar": "الكل سواسية قدام القانون، ده مبدأ سيادة القانون الأساسي",
+   "bytes": 36288
+  },
+  {
+   "line": 4,
+   "file": "day11-line004.mp3",
+   "sentence_id": "zh-c2-day11-s04",
+   "zh": "疑罪从无体现了对人权的尊重。",
+   "pinyin": "Yízuì cóngwú tǐxiàn le duì rénquán de zūnzhòng.",
+   "ar": "البراءة عند الشك احترام لحقوق الإنسان",
+   "bytes": 29184
+  },
+  {
+   "line": 5,
+   "file": "day11-line005.mp3",
+   "sentence_id": "zh-c2-day11-s05",
+   "zh": "司法独立是公正审判的前提。",
+   "pinyin": "Sīfǎ dúlì shì gōngzhèng shěnpàn de qiántí.",
+   "ar": "استقلال القضاء شرط للمحاكمة العادلة",
+   "bytes": 25728
+  },
+  {
+   "line": 6,
+   "file": "day11-line006.mp3",
+   "sentence_id": "zh-c2-day11-s06",
+   "zh": "法律的权威来自于人民的普遍信仰。",
+   "pinyin": "Fǎlǜ de quánwēi láizì yú rénmín de pǔbiàn xìnyǎng.",
+   "ar": "هيبة القانون من إيمان الناس بيه",
+   "bytes": 31488
+  },
+  {
+   "line": 7,
+   "file": "day11-line007.mp3",
+   "sentence_id": "zh-c2-day11-s07",
+   "zh": "迟到的正义非正义。",
+   "pinyin": "Chídào de zhèngyì fēizhèngyì.",
+   "ar": "العدالة المتأخرة مش عدالة",
+   "bytes": 18432
+  },
+  {
+   "line": 8,
+   "file": "day11-line008.mp3",
+   "sentence_id": "zh-c2-day11-s08",
+   "zh": "律师的职责是维护当事人的合法权益。",
+   "pinyin": "Lǜshī de zhízé shì wéihù dāngshìrén de héfǎ quányì.",
+   "ar": "دور المحامي حماية الحقوق المشروعة لموكله",
+   "bytes": 31104
+  },
+  {
+   "line": 9,
+   "file": "day11-line009.mp3",
+   "sentence_id": "zh-c2-day11-s09",
+   "zh": "证据必须确实、充分，才能定案。",
+   "pinyin": "Zhèngjù bìxū quèshí, chōngfèn, cáinéng dìngàn.",
+   "ar": "الدليل لازم يكون قاطع وكافي علشان يتحكم في القضية",
+   "bytes": 23808
+  },
+  {
+   "line": 10,
+   "file": "day11-line010.mp3",
+   "sentence_id": "zh-c2-day11-s10",
+   "zh": "量刑应当宽严相济，罚当其罪。",
+   "pinyin": "Liàngxíng yīngdāng kuānyán xiāngjì, fádāng qízuì.",
+   "ar": "العقوبة لازم توازن بين الشدة والرحمة وتناسب الجريمة",
+   "bytes": 31872
+  },
+  {
+   "line": 11,
+   "file": "day11-line011.mp3",
+   "sentence_id": "zh-c2-day11-s11",
+   "zh": "法律援助让弱势群体也能打得起官司。",
+   "pinyin": "Fǎlǜ yuánzhù ràng ruòshì qúntǐ yě néng dǎ de qǐ guānsī.",
+   "ar": "المساعدة القانونية بتخلي الضعفاء يقدروا يقاضوا",
+   "bytes": 29568
+  },
+  {
+   "line": 12,
+   "file": "day11-line012.mp3",
+   "sentence_id": "zh-c2-day11-s12",
+   "zh": "司法公开有利于提升公信力。",
+   "pinyin": "Sīfǎ gōngkāi yǒu lìyú tíshēng gōngxìnlì.",
+   "ar": "علنية القضاء بترفع المصداقية",
+   "bytes": 28608
+  },
+  {
+   "line": 13,
+   "file": "day11-line013.mp3",
+   "sentence_id": "zh-c2-day11-s13",
+   "zh": "冤假错案的纠正彰显了司法的勇气。",
+   "pinyin": "Yuānjiǎ cuòàn de jiūzhèng zhāngxiǎn le sīfǎ de yǒngqì.",
+   "ar": "تصحيح الأحكام الظالمة بيظهر شجاعة القضاء",
+   "bytes": 30144
+  },
+  {
+   "line": 14,
+   "file": "day11-line014.mp3",
+   "sentence_id": "zh-c2-day11-s14",
+   "zh": "法律的生命力在于实施。",
+   "pinyin": "Fǎlǜ de shēngmìnglì zài yú shíshī.",
+   "ar": "حياة القانون في تنفيذه",
+   "bytes": 21312
+  },
+  {
+   "line": 15,
+   "file": "day11-line015.mp3",
+   "sentence_id": "zh-c2-day11-s15",
+   "zh": "法治与人治的根本区别在于权力是否受约束。",
+   "pinyin": "Fǎzhì yǔ rénzhì de gēnběn qūbié zài yú quánlì shìfǒu shòuyuēshù.",
+   "ar": "الفرق الجوهري بين حكم القانون وحكم الفرد هو تقييد السلطة",
+   "bytes": 34752
+  }
+ ]
+}

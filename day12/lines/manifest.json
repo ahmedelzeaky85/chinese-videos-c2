@@ -1,0 +1,188 @@
+{
+ "level": "c2",
+ "day": 12,
+ "count": 20,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day12-line001.mp3",
+   "sentence_id": "zh-c2-day12-s01",
+   "zh": "欧麦尔，你的论文写得怎么样了？",
+   "pinyin": "Ōumàiěr, nǐ de lùnwén xiěde zěnmeyàng le?",
+   "ar": "عمر، البحث بتاعك عمل إيه؟",
+   "bytes": 22464
+  },
+  {
+   "line": 2,
+   "file": "day12-line002.mp3",
+   "sentence_id": "zh-c2-day12-s02",
+   "zh": "文献综述总算写完了，正在搭框架。",
+   "pinyin": "Wénxiàn zōngshù zǒngsuàn xiě wán le, zhèngzài dā kuāngjià.",
+   "ar": "مراجعة الأدبيات خلصت الحمد لله، بدأت أبني الهيكل",
+   "bytes": 28224
+  },
+  {
+   "line": 3,
+   "file": "day12-line003.mp3",
+   "sentence_id": "zh-c2-day12-s03",
+   "zh": "文献综述最磨人了，要读那么多东西。",
+   "pinyin": "Wénxiàn zōngshù zuì mó rén le, yào dú nàme duō dōngxī.",
+   "ar": "مراجعة الأدبيات أكتر حاجة مرهقة، لازم تقرا كتير",
+   "bytes": 32832
+  },
+  {
+   "line": 4,
+   "file": "day12-line004.mp3",
+   "sentence_id": "zh-c2-day12-s04",
+   "zh": "是啊，关键是不能罗列，要有批判性的梳理。",
+   "pinyin": "Shì a, guānjiàn shì bùnéng luóliè, yào yǒu pīpànxìng de shūlǐ.",
+   "ar": "أيوه، المهم متعددش بس، لازم تحلل بعين نقدية",
+   "bytes": 37824
+  },
+  {
+   "line": 5,
+   "file": "day12-line005.mp3",
+   "sentence_id": "zh-c2-day12-s05",
+   "zh": "你的研究问题定下来了吗？",
+   "pinyin": "Nǐ de yánjiū wèntí dìng xiàlái le ma?",
+   "ar": "سؤال البحث بتاعك اتحدد؟",
+   "bytes": 20544
+  },
+  {
+   "line": 6,
+   "file": "day12-line006.mp3",
+   "sentence_id": "zh-c2-day12-s06",
+   "zh": "定了，但导师说范围还可以再收窄一点。",
+   "pinyin": "Dìng le, dàn dǎoshī shuō fànwéi hái kěyǐ zài shōuzhǎi yì diǎn.",
+   "ar": "اتحدد، بس المشرف قال النطاق ممكن يضيق شوية",
+   "bytes": 30912
+  },
+  {
+   "line": 7,
+   "file": "day12-line007.mp3",
+   "sentence_id": "zh-c2-day12-s07",
+   "zh": "他说得对，题目越小，越容易做深。",
+   "pinyin": "Tā shuō de duì, tímù yuèxiǎo, yuè róngyì zuò shēn.",
+   "ar": "هو صح، كل ما الموضوع يضيق، يسهل تعمق فيه",
+   "bytes": 29952
+  },
+  {
+   "line": 8,
+   "file": "day12-line008.mp3",
+   "sentence_id": "zh-c2-day12-s08",
+   "zh": "就是这个理。我现在在纠结用什么研究方法。",
+   "pinyin": "Jiùshì zhège lǐ. Wǒ xiànzài zài jiūjié yòng shénme yánjiū fāngfǎ.",
+   "ar": "هو ده الكلام. أنا حيران في منهج البحث",
+   "bytes": 32448
+  },
+  {
+   "line": 9,
+   "file": "day12-line009.mp3",
+   "sentence_id": "zh-c2-day12-s09",
+   "zh": "量化还是定性？",
+   "pinyin": "Liànghuà háishì dìngxìng?",
+   "ar": "كمي ولا كيفي؟",
+   "bytes": 17472
+  },
+  {
+   "line": 10,
+   "file": "day12-line010.mp3",
+   "sentence_id": "zh-c2-day12-s10",
+   "zh": "我倾向两者结合，但工作量会翻倍。",
+   "pinyin": "Wǒ qīngxiàng liǎngzhě jiéhé, dàn gōngzuòliàng huì fānbèi.",
+   "ar": "أنا ميل للاتنين مع بعض، بس الشغل هيتضاعف",
+   "bytes": 29952
+  },
+  {
+   "line": 11,
+   "file": "day12-line011.mp3",
+   "sentence_id": "zh-c2-day12-s11",
+   "zh": "方法得配得上问题，不能为了复杂而复杂。",
+   "pinyin": "Fāngfǎ depèi de shàng wèntí, bùnéng wèi le fùzá ér fùzá.",
+   "ar": "المنهج لازم يناسب السؤال، متعقدش علشان التعقيد",
+   "bytes": 36288
+  },
+  {
+   "line": 12,
+   "file": "day12-line012.mp3",
+   "sentence_id": "zh-c2-day12-s12",
+   "zh": "说得对。另外引用格式也让我头疼。",
+   "pinyin": "Shuō de duì. Lìngwài yǐnyòng géshì yě ràng wǒ tóuténg.",
+   "ar": "كلام صح. وكمان توثيق المراجع مضيقني",
+   "bytes": 32832
+  },
+  {
+   "line": 13,
+   "file": "day12-line013.mp3",
+   "sentence_id": "zh-c2-day12-s13",
+   "zh": "用文献管理软件吧，能省一半的时间。",
+   "pinyin": "Yòng wénxiàn guǎnlǐ ruǎnjiàn ba, néngshěng yí bàn de shíjiān.",
+   "ar": "استخدم برنامج إدارة المراجع، هيوفرلك نص الوقت",
+   "bytes": 29952
+  },
+  {
+   "line": 14,
+   "file": "day12-line014.mp3",
+   "sentence_id": "zh-c2-day12-s14",
+   "zh": "好主意。你的论文呢？进展如何？",
+   "pinyin": "Hǎo zhǔyì. Nǐ de lùnwén ne? Jìnzhǎn rúhé?",
+   "ar": "فكرة حلوة. وإنت؟ بحثك عمل إيه؟",
+   "bytes": 27648
+  },
+  {
+   "line": 15,
+   "file": "day12-line015.mp3",
+   "sentence_id": "zh-c2-day12-s15",
+   "zh": "初稿写完了，正在经历第无数次修改。",
+   "pinyin": "Chūgǎo xiě wán le, zhèngzài jīnglì dì wúshùcì xiūgǎi.",
+   "ar": "المسودة خلصت، وبعدل فيها للمرة المليون",
+   "bytes": 31872
+  },
+  {
+   "line": 16,
+   "file": "day12-line016.mp3",
+   "sentence_id": "zh-c2-day12-s16",
+   "zh": "哈哈，好论文都是改出来的。",
+   "pinyin": "Hāhā, hǎo lùnwén dōu shì gǎi chūlái de.",
+   "ar": "ههه، البحث الكويس بيطلع من التعديل",
+   "bytes": 23808
+  },
+  {
+   "line": 17,
+   "file": "day12-line017.mp3",
+   "sentence_id": "zh-c2-day12-s17",
+   "zh": "最痛苦的是删掉自己心爱的段落。",
+   "pinyin": "Zuì tòngkǔ de shì shāndiào zìjǐ xīnài de duànluò.",
+   "ar": "أصعب حاجة إنك تمسح فقرات بتحبها",
+   "bytes": 26304
+  },
+  {
+   "line": 18,
+   "file": "day12-line018.mp3",
+   "sentence_id": "zh-c2-day12-s18",
+   "zh": "这叫「杀婴」，写作者的必修课。",
+   "pinyin": "Zhè jiào 「 shāyīng 」, xiězuòzhě de bìxiūkè.",
+   "ar": "ده اسمه قتل العزيز، درس لازم لأي كاتب",
+   "bytes": 26112
+  },
+  {
+   "line": 19,
+   "file": "day12-line019.mp3",
+   "sentence_id": "zh-c2-day12-s19",
+   "zh": "周五导师见面之前，我得把讨论部分写完。",
+   "pinyin": "Zhōuwǔ dǎoshī jiànmiàn zhīqián, wǒ de bǎ tǎolùn bùfèn xiě wán.",
+   "ar": "قبل معاد المشرف الجمعة، لازم أخلص قسم المناقشة",
+   "bytes": 30144
+  },
+  {
+   "line": 20,
+   "file": "day12-line020.mp3",
+   "sentence_id": "zh-c2-day12-s20",
+   "zh": "加油吧，我们都是这么熬过来的。",
+   "pinyin": "Jiāyóu ba, wǒmen dōu shì zhème áoguòlái de.",
+   "ar": "بالتوفيق، كلنا عدينا من نفس الطريق",
+   "bytes": 20544
+  }
+ ]
+}
