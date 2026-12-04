@@ -1,0 +1,143 @@
+{
+ "level": "c2",
+ "day": 5,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day05-line001.mp3",
+   "sentence_id": "zh-c2-day05-s01",
+   "zh": "他的幽默总能在尴尬的时刻化解紧张。",
+   "pinyin": "Tā de yōumò zǒngnéng zài gāngà de shíkè huàjiě jǐnzhāng.",
+   "ar": "دعابته دايما بتهدي التوتر في اللحظات المحرجة",
+   "bytes": 33408
+  },
+  {
+   "line": 2,
+   "file": "day05-line002.mp3",
+   "sentence_id": "zh-c2-day05-s02",
+   "zh": "自嘲是一种高级的智慧。",
+   "pinyin": "Zìcháo shì yì zhǒng gāojí de zhìhuì.",
+   "ar": "السخرية من النفس حكمة راقية",
+   "bytes": 21888
+  },
+  {
+   "line": 3,
+   "file": "day05-line003.mp3",
+   "sentence_id": "zh-c2-day05-s03",
+   "zh": "这个笑话的包袱抖得恰到好处。",
+   "pinyin": "Zhège xiàohuà de bāofú dǒu de qiàdào hǎochù.",
+   "ar": "نقطة النكتة دي اتقالت في وقتها المظبوط",
+   "bytes": 23424
+  },
+  {
+   "line": 4,
+   "file": "day05-line004.mp3",
+   "sentence_id": "zh-c2-day05-s04",
+   "zh": "讽刺的力量在于让人笑中带泪。",
+   "pinyin": "Fěngcì de lìliàng zài yú ràng rén xiào zhōng dàilèi.",
+   "ar": "قوة السخرية في إنها تضحك وتدمع في نفس الوقت",
+   "bytes": 28032
+  },
+  {
+   "line": 5,
+   "file": "day05-line005.mp3",
+   "sentence_id": "zh-c2-day05-s05",
+   "zh": "他的段子看似轻松，实则意味深长。",
+   "pinyin": "Tā de duànzi kànshì qīngsōng, shízé yìwèi shēncháng.",
+   "ar": "نكته شكلها خفيفة، بس معناها عميق",
+   "bytes": 32064
+  },
+  {
+   "line": 6,
+   "file": "day05-line006.mp3",
+   "sentence_id": "zh-c2-day05-s06",
+   "zh": "幽默是人际交往的润滑剂。",
+   "pinyin": "Yōumò shì rénjì jiāowǎng de rùnhuájì.",
+   "ar": "الفكاهة هي زيت العلاقات الاجتماعية",
+   "bytes": 24192
+  },
+  {
+   "line": 7,
+   "file": "day05-line007.mp3",
+   "sentence_id": "zh-c2-day05-s07",
+   "zh": "这部喜剧用笑声揭示了社会的荒诞。",
+   "pinyin": "Zhèbù xǐjù yòng xiàoshēng jiēshì le shèhuì de huāngdàn.",
+   "ar": "الكوميديا دي كشفت عبث المجتمع بالضحك",
+   "bytes": 29184
+  },
+  {
+   "line": 8,
+   "file": "day05-line008.mp3",
+   "sentence_id": "zh-c2-day05-s08",
+   "zh": "会开玩笑的人，往往情商都不低。",
+   "pinyin": "Huì kāi wánxiào de rén, wǎngwǎng qíngshāng dōu bù dī.",
+   "ar": "اللي بيعرف يهزر، غالبا ذكاه العاطفي عالي",
+   "bytes": 24768
+  },
+  {
+   "line": 9,
+   "file": "day05-line009.mp3",
+   "sentence_id": "zh-c2-day05-s09",
+   "zh": "他的冷幽默让人忍俊不禁。",
+   "pinyin": "Tā de lěng yōumò ràng rén rěnjùn bùjīn.",
+   "ar": "دعابته الجافة بتخلي الناس متقدرش تمسك ضحكها",
+   "bytes": 22272
+  },
+  {
+   "line": 10,
+   "file": "day05-line010.mp3",
+   "sentence_id": "zh-c2-day05-s10",
+   "zh": "讽刺文学是社会的镜子。",
+   "pinyin": "Fěngcì wénxué shì shèhuì de jìngzi.",
+   "ar": "الأدب الساخر مراية المجتمع",
+   "bytes": 21888
+  },
+  {
+   "line": 11,
+   "file": "day05-line011.mp3",
+   "sentence_id": "zh-c2-day05-s11",
+   "zh": "开玩笑要注意场合，否则会弄巧成拙。",
+   "pinyin": "Kāi wánxiào yào zhùyì chǎnghé, fǒuzé huì nòngqiǎo chéngzhuō.",
+   "ar": "الهزار ليه وقته، وإلا بيقلب ضدك",
+   "bytes": 31488
+  },
+  {
+   "line": 12,
+   "file": "day05-line012.mp3",
+   "sentence_id": "zh-c2-day05-s12",
+   "zh": "她的调侃温和而不失锋芒。",
+   "pinyin": "Tā de tiáokǎn wēnhé ér bù shī fēngmáng.",
+   "ar": "هزارها لطيف بس فيه حدة",
+   "bytes": 26304
+  },
+  {
+   "line": 13,
+   "file": "day05-line013.mp3",
+   "sentence_id": "zh-c2-day05-s13",
+   "zh": "幽默背后是看透世事的豁达。",
+   "pinyin": "Yōumò bèihòu shì kàntòu shìshì de huòdá.",
+   "ar": "ورا الفكاهة رؤية صافية للدنيا",
+   "bytes": 26304
+  },
+  {
+   "line": 14,
+   "file": "day05-line014.mp3",
+   "sentence_id": "zh-c2-day05-s14",
+   "zh": "这个段子在网上疯传，成了热门话题。",
+   "pinyin": "Zhège duànzi zài wǎngshàng fēngchuán, chéng le rèmén huàtí.",
+   "ar": "النكتة دي انتشرت على النت وبقت ترند",
+   "bytes": 28608
+  },
+  {
+   "line": 15,
+   "file": "day05-line015.mp3",
+   "sentence_id": "zh-c2-day05-s15",
+   "zh": "笑声是缓解压力的良药。",
+   "pinyin": "Xiàoshēng shì huǎnjiě yālì de liángyào.",
+   "ar": "الضحك دوا للضغط",
+   "bytes": 23424
+  }
+ ]
+}

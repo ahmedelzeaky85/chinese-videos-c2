@@ -1,0 +1,143 @@
+{
+ "level": "c2",
+ "day": 4,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day04-line001.mp3",
+   "sentence_id": "zh-c2-day04-s01",
+   "zh": "双方就共同关心的问题深入交换了意见。",
+   "pinyin": "Shuāngfāng jiù gòngtóng guānxīn de wèntí shēnrù jiāohuàn le yìjiàn.",
+   "ar": "الطرفين تبادلوا الآراء بعمق في القضايا المشتركة",
+   "bytes": 28992
+  },
+  {
+   "line": 2,
+   "file": "day04-line002.mp3",
+   "sentence_id": "zh-c2-day04-s02",
+   "zh": "会谈在坦诚友好的气氛中进行。",
+   "pinyin": "Huì tán zài tǎnchéng yǒuhǎo de qìfēn zhōng jìnxíng.",
+   "ar": "المحادثات جرت في جو صريح وودي",
+   "bytes": 27072
+  },
+  {
+   "line": 3,
+   "file": "day04-line003.mp3",
+   "sentence_id": "zh-c2-day04-s03",
+   "zh": "我们对这一事态表示严重关切。",
+   "pinyin": "Wǒmen duì zhè yí shìtài biǎoshì yánzhòng guānqiè.",
+   "ar": "إحنا بنعبر عن قلقنا البالغ تجاه التطور ده",
+   "bytes": 25728
+  },
+  {
+   "line": 4,
+   "file": "day04-line004.mp3",
+   "sentence_id": "zh-c2-day04-s04",
+   "zh": "中方敦促有关各方保持克制。",
+   "pinyin": "Zhōngfāng dūncù yǒu guān gèfāng bǎochí kèzhì.",
+   "ar": "الجانب الصيني بيدعو الأطراف المعنية لضبط النفس",
+   "bytes": 23424
+  },
+  {
+   "line": 5,
+   "file": "day04-line005.mp3",
+   "sentence_id": "zh-c2-day04-s05",
+   "zh": "这一举动无助于问题的解决。",
+   "pinyin": "Zhèyī jǔdòng wúzhùyú wèntí de jiějué.",
+   "ar": "الخطوة دي مش بتساعد في حل المشكلة",
+   "bytes": 27072
+  },
+  {
+   "line": 6,
+   "file": "day04-line006.mp3",
+   "sentence_id": "zh-c2-day04-s06",
+   "zh": "双方同意通过对话协商处理分歧。",
+   "pinyin": "Shuāngfāng tóngyì tōngguò duì huà xiéshāng chǔlǐ fēnqí.",
+   "ar": "الطرفين اتفقوا يعالجوا الخلافات بالحوار والتشاور",
+   "bytes": 27648
+  },
+  {
+   "line": 7,
+   "file": "day04-line007.mp3",
+   "sentence_id": "zh-c2-day04-s07",
+   "zh": "我们对此表示遗憾，并保留进一步反应的权利。",
+   "pinyin": "Wǒmen duì cǐ biǎoshì yíhàn, bìng bǎoliú jìnyíbù fǎnyìng de quánlì.",
+   "ar": "بنعرب عن أسفنا لكده وبنحتفظ بحق الرد",
+   "bytes": 33984
+  },
+  {
+   "line": 8,
+   "file": "day04-line008.mp3",
+   "sentence_id": "zh-c2-day04-s08",
+   "zh": "合作是双方唯一正确的选择。",
+   "pinyin": "Hézuò shì shuāngfāng wéiyī zhèngquè de xuǎnzé.",
+   "ar": "التعاون هو الاختيار الصح الوحيد للطرفين",
+   "bytes": 31104
+  },
+  {
+   "line": 9,
+   "file": "day04-line009.mp3",
+   "sentence_id": "zh-c2-day04-s09",
+   "zh": "这次访问取得了丰硕的成果。",
+   "pinyin": "Zhècì fǎngwèn qǔdé le fēngshuò de chéngguǒ.",
+   "ar": "الزيارة دي حققت نتايج مثمرة",
+   "bytes": 24768
+  },
+  {
+   "line": 10,
+   "file": "day04-line010.mp3",
+   "sentence_id": "zh-c2-day04-s10",
+   "zh": "我们呼吁国际社会共同应对这一挑战。",
+   "pinyin": "Wǒmen hūyù guójì shèhuì gòngtóng yìngduì zhèyī tiǎozhàn.",
+   "ar": "بننادي المجتمع الدولي يواجه التحدي ده مع بعض",
+   "bytes": 28608
+  },
+  {
+   "line": 11,
+   "file": "day04-line011.mp3",
+   "sentence_id": "zh-c2-day04-s11",
+   "zh": "任何单方面的行动都不利于局势的稳定。",
+   "pinyin": "Rènhé dānfāngmiàn de xíngdòng dōu bú lìyú júshì de wěndìng.",
+   "ar": "أي تحرك أحادي مش هيساعد استقرار الوضع",
+   "bytes": 30144
+  },
+  {
+   "line": 12,
+   "file": "day04-line012.mp3",
+   "sentence_id": "zh-c2-day04-s12",
+   "zh": "双方重申了对双边关系的重视。",
+   "pinyin": "Shuāngfāng chóngshēn le duì shuāngbiān guānxì de zhòngshì.",
+   "ar": "الطرفين أكدوا تاني على أهمية العلاقات الثنائية",
+   "bytes": 23232
+  },
+  {
+   "line": 13,
+   "file": "day04-line013.mp3",
+   "sentence_id": "zh-c2-day04-s13",
+   "zh": "这一声明释放出了积极的信号。",
+   "pinyin": "Zhèyī shēngmíng shìfàng chū le jījí de xìnhào.",
+   "ar": "البيان ده بعت إشارات إيجابية",
+   "bytes": 23232
+  },
+  {
+   "line": 14,
+   "file": "day04-line014.mp3",
+   "sentence_id": "zh-c2-day04-s14",
+   "zh": "我们希望有关方面言行一致，恪守承诺。",
+   "pinyin": "Wǒmen xīwàng yǒu guān fāngmiàn yánxíng yízhì, kèshǒu chéngnuò.",
+   "ar": "بنتمنى الأطراف المعنية تلتزم بكلامها وتوفي بوعودها",
+   "bytes": 31488
+  },
+  {
+   "line": 15,
+   "file": "day04-line015.mp3",
+   "sentence_id": "zh-c2-day04-s15",
+   "zh": "分歧不应成为阻碍合作的借口。",
+   "pinyin": "Fēnqí bù yīng chéngwéi zǔài hézuò de jièkǒu.",
+   "ar": "الخلافات مينفعش تبقى حجة تعيق التعاون",
+   "bytes": 28224
+  }
+ ]
+}

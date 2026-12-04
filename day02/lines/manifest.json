@@ -1,0 +1,143 @@
+{
+ "level": "c2",
+ "day": 2,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day02-line001.mp3",
+   "sentence_id": "zh-c2-day02-s01",
+   "zh": "这件事他已经胸有成竹，不必担心。",
+   "pinyin": "Zhèjiàn shì tā yǐjīng xiōngyǒu chéngzhú, bú bì dānxīn.",
+   "ar": "هو حاطط خطة محكمة للموضوع ده، متقلقش",
+   "bytes": 26688
+  },
+  {
+   "line": 2,
+   "file": "day02-line002.mp3",
+   "sentence_id": "zh-c2-day02-s02",
+   "zh": "他们俩一见面就针锋相对，互不相让。",
+   "pinyin": "Tāmen liǎyī jiànmiàn jiù zhēnfēng xiāngduì, hùbù xiāngràng.",
+   "ar": "الاتنين أول ما بيتقابلوا بيتخانقوا ومحدش بيسيبها للتاني",
+   "bytes": 31104
+  },
+  {
+   "line": 3,
+   "file": "day02-line003.mp3",
+   "sentence_id": "zh-c2-day02-s03",
+   "zh": "这项工作千头万绪，需要耐心梳理。",
+   "pinyin": "Zhèxiàng gōngzuò qiāntóu wànxù, xūyào nàixīn shūlǐ.",
+   "ar": "الشغلانة دي معقدة ومتشعبة، محتاجة صبر في الترتيب",
+   "bytes": 32832
+  },
+  {
+   "line": 4,
+   "file": "day02-line004.mp3",
+   "sentence_id": "zh-c2-day02-s04",
+   "zh": "他的话一针见血，指出了问题的要害。",
+   "pinyin": "Tā dehuà yì zhēnjiànxuè, zhǐchū le wèntí de yào hài.",
+   "ar": "كلامه كان في الصميم، وضح لب المشكلة",
+   "bytes": 32832
+  },
+  {
+   "line": 5,
+   "file": "day02-line005.mp3",
+   "sentence_id": "zh-c2-day02-s05",
+   "zh": "我们不能半途而废，一定要坚持到底。",
+   "pinyin": "Wǒmen bùnéng bàntú érfèi, yídìng yào jiānchí dàodǐ.",
+   "ar": "مينفعش نقف في نص الطريق، لازم نكمل للآخر",
+   "bytes": 30528
+  },
+  {
+   "line": 6,
+   "file": "day02-line006.mp3",
+   "sentence_id": "zh-c2-day02-s06",
+   "zh": "这个项目举步维艰，资金成了最大的瓶颈。",
+   "pinyin": "Zhège xiàngmù jǔbù wéijiān, zījīn chéng le zuì dà de píngjǐng.",
+   "ar": "المشروع ده ماشي بصعوبة، والتمويل أكبر عقبة",
+   "bytes": 35328
+  },
+  {
+   "line": 7,
+   "file": "day02-line007.mp3",
+   "sentence_id": "zh-c2-day02-s07",
+   "zh": "他做事一向雷厉风行，从不拖泥带水。",
+   "pinyin": "Tā zuòshì yí xiàng léilì fēngxíng, cóngbù tuōní dàishuǐ.",
+   "ar": "هو في شغله دايما حاسم وسريع، عمره ما بيماطل",
+   "bytes": 30144
+  },
+  {
+   "line": 8,
+   "file": "day02-line008.mp3",
+   "sentence_id": "zh-c2-day02-s08",
+   "zh": "面对诱惑，我们要守住底线，不为所动。",
+   "pinyin": "Miànduì yòuhuò, wǒmen yào shǒuzhù dǐxiàn, bú wèisuǒdòng.",
+   "ar": "قدام الإغراء، لازم نحافظ على خطنا الأحمر ومتهزش",
+   "bytes": 32448
+  },
+  {
+   "line": 9,
+   "file": "day02-line009.mp3",
+   "sentence_id": "zh-c2-day02-s09",
+   "zh": "两地分居的生活让他们聚少离多。",
+   "pinyin": "Liǎngdì fēnjū de shēnghuó ràng tāmen jùshǎo líduō.",
+   "ar": "العيشة في مدينتين خلتهم بيتقابلوا قليل",
+   "bytes": 24384
+  },
+  {
+   "line": 10,
+   "file": "day02-line010.mp3",
+   "sentence_id": "zh-c2-day02-s10",
+   "zh": "这次的失败给他敲响了警钟。",
+   "pinyin": "Zhècì de shībài gěi tā qiāoxiǎng le jǐngzhōng.",
+   "ar": "الفشل ده دق ليه ناقوس الخطر",
+   "bytes": 23808
+  },
+  {
+   "line": 11,
+   "file": "day02-line011.mp3",
+   "sentence_id": "zh-c2-day02-s11",
+   "zh": "她的演讲声情并茂，赢得了满堂喝彩。",
+   "pinyin": "Tā de yǎnjiǎng shēngqíng bìngmào, yíngdé le mǎntáng hècǎi.",
+   "ar": "عرضها كان مليان إحساس وأخد تصفيق القاعة كلها",
+   "bytes": 33984
+  },
+  {
+   "line": 12,
+   "file": "day02-line012.mp3",
+   "sentence_id": "zh-c2-day02-s12",
+   "zh": "解决问题要抓住主要矛盾，纲举目张。",
+   "pinyin": "Jiějué wèntí yào zhuāzhù zhǔyào máodùn, gāngjǔ mùzhāng.",
+   "ar": "حل المشكلة بيبدأ بالتضارب الرئيسي، والباقي بيتبع",
+   "bytes": 35712
+  },
+  {
+   "line": 13,
+   "file": "day02-line013.mp3",
+   "sentence_id": "zh-c2-day02-s13",
+   "zh": "经过这次风波，两人重归于好。",
+   "pinyin": "Jīngguò zhècì fēngbō, liǎngrén zhòngguī yúhǎo.",
+   "ar": "بعد الأزمة دي، الاتنين رجعوا أصحاب تاني",
+   "bytes": 29184
+  },
+  {
+   "line": 14,
+   "file": "day02-line014.mp3",
+   "sentence_id": "zh-c2-day02-s14",
+   "zh": "他的建议切中时弊，得到了广泛认同。",
+   "pinyin": "Tā de jiànyì qièzhòng shíbì, dedào le guǎngfàn rèntóng.",
+   "ar": "اقتراحه لمّس المشكلة الحقيقية وكسب تأييد واسع",
+   "bytes": 31488
+  },
+  {
+   "line": 15,
+   "file": "day02-line015.mp3",
+   "sentence_id": "zh-c2-day02-s15",
+   "zh": "做事不能一劳永逸，需要持之以恒。",
+   "pinyin": "Zuòshì bùnéng yì láoyǒngyì, xūyào chízhī yǐhéng.",
+   "ar": "الشغل مش حاجة بتتعمل مرة وتخلص، محتاج مثابرة",
+   "bytes": 33024
+  }
+ ]
+}

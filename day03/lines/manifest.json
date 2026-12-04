@@ -1,0 +1,143 @@
+{
+ "level": "c2",
+ "day": 3,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day03-line001.mp3",
+   "sentence_id": "zh-c2-day03-s01",
+   "zh": "这篇文章的论点看似有力，实则站不住脚。",
+   "pinyin": "Zhè piānwénzhāng de lùndiǎn kànshì yǒu lì, shízé zhànbù zhùjiǎo.",
+   "ar": "حجج المقال شكلها قوية، بس في الحقيقة مش بتقف على رجل",
+   "bytes": 35328
+  },
+  {
+   "line": 2,
+   "file": "day03-line002.mp3",
+   "sentence_id": "zh-c2-day03-s02",
+   "zh": "我们不能人云亦云，要有自己的判断。",
+   "pinyin": "Wǒmen bùnéng rényún yìyún, yào yǒu zìjǐ de pànduàn.",
+   "ar": "مينفعش نردد ورا الناس، لازم يكون لينا رأينا",
+   "bytes": 27072
+  },
+  {
+   "line": 3,
+   "file": "day03-line003.mp3",
+   "sentence_id": "zh-c2-day03-s03",
+   "zh": "他的论证存在明显的逻辑漏洞。",
+   "pinyin": "Tā de lùnzhèng cúnzài míngxiǎn de luójí lòudòng.",
+   "ar": "في استدلاله ثغرات منطقية واضحة",
+   "bytes": 25728
+  },
+  {
+   "line": 4,
+   "file": "day03-line004.mp3",
+   "sentence_id": "zh-c2-day03-s04",
+   "zh": "批判性思维要求我们质疑既有的假设。",
+   "pinyin": "Pīpànxìng sīwéi yāoqiú wǒmen zhìyí jìyǒu de jiǎshè.",
+   "ar": "التفكير النقدي بيطلب إننا نشكك في الافتراضات السائدة",
+   "bytes": 31104
+  },
+  {
+   "line": 5,
+   "file": "day03-line005.mp3",
+   "sentence_id": "zh-c2-day03-s05",
+   "zh": "这个结论以偏概全，缺乏代表性。",
+   "pinyin": "Zhège jiélùn yǐpiān gàiquán, quēfá dàibiǎoxìng.",
+   "ar": "الاستنتاج ده عمّم من حالة جزئية ومش ممثل",
+   "bytes": 28032
+  },
+  {
+   "line": 6,
+   "file": "day03-line006.mp3",
+   "sentence_id": "zh-c2-day03-s06",
+   "zh": "数据可以说话，但也可能被操纵。",
+   "pinyin": "Shùjù kěyǐ shuōhuà, dàn yě kěnéng bèi cāozòng.",
+   "ar": "البيانات ممكن تتكلم، بس ممكن تتلاعب بيها برضه",
+   "bytes": 28224
+  },
+  {
+   "line": 7,
+   "file": "day03-line007.mp3",
+   "sentence_id": "zh-c2-day03-s07",
+   "zh": "我们应当区分事实与观点。",
+   "pinyin": "Wǒmen yīngdāng qūfēn shìshí yǔ guāndiǎn.",
+   "ar": "لازم نفرق بين الحقيقة والرأي",
+   "bytes": 23808
+  },
+  {
+   "line": 8,
+   "file": "day03-line008.mp3",
+   "sentence_id": "zh-c2-day03-s08",
+   "zh": "他的分析鞭辟入里，令人信服。",
+   "pinyin": "Tā de fēnxī biānpì rùlǐ, lìngrén xìnfú.",
+   "ar": "تحليله عميق ودقيق، مقنع فعلا",
+   "bytes": 28032
+  },
+  {
+   "line": 9,
+   "file": "day03-line009.mp3",
+   "sentence_id": "zh-c2-day03-s09",
+   "zh": "相关性并不等于因果关系。",
+   "pinyin": "Xiāngguānxìng bìngbù děngyú yīnguǒ guānxì.",
+   "ar": "الارتباط مش معناه السببية",
+   "bytes": 26304
+  },
+  {
+   "line": 10,
+   "file": "day03-line010.mp3",
+   "sentence_id": "zh-c2-day03-s10",
+   "zh": "这个实验的样本量太小，结论难以推广。",
+   "pinyin": "Zhège shíyàn de yàngběnliàng tài xiǎo, jiélùn nányǐ tuīguǎng.",
+   "ar": "عينة التجربة دي صغيرة أوي، والنتايج صعب تعميمها",
+   "bytes": 28224
+  },
+  {
+   "line": 11,
+   "file": "day03-line011.mp3",
+   "sentence_id": "zh-c2-day03-s11",
+   "zh": "面对权威的观点，我们也要敢于质疑。",
+   "pinyin": "Miànduì quánwēi de guāndiǎn, wǒmen yě yào gǎnyú zhìyí.",
+   "ar": "قدام رأي الكبار، لازم برضه نقدر نشكك",
+   "bytes": 26112
+  },
+  {
+   "line": 12,
+   "file": "day03-line012.mp3",
+   "sentence_id": "zh-c2-day03-s12",
+   "zh": "媒体报道往往带有立场，阅读时需加以甄别。",
+   "pinyin": "Méitǐ bàodào wǎngwǎng dàiyǒu lìchǎng, yuèdú shíxū jiāyǐ zhēnbié.",
+   "ar": "تقارير الإعلام غالبا ليها موقف، ولازم نميز وإحنا بنقرا",
+   "bytes": 34944
+  },
+  {
+   "line": 13,
+   "file": "day03-line013.mp3",
+   "sentence_id": "zh-c2-day03-s13",
+   "zh": "这个比喻看似巧妙，实际上混淆了概念。",
+   "pinyin": "Zhège bǐ yù kànshì qiǎomiào, shíjìshàng hùnxiáo le gàiniàn.",
+   "ar": "التشبيه ده شكله ذكي، بس في الحقيقة بيخلط المفاهيم",
+   "bytes": 33792
+  },
+  {
+   "line": 14,
+   "file": "day03-line014.mp3",
+   "sentence_id": "zh-c2-day03-s14",
+   "zh": "任何理论都有其适用范围和局限。",
+   "pinyin": "Rènhé lǐlùn dōu yǒu qí shìyòng fànwéi hé júxiàn.",
+   "ar": "أي نظرية ليها نطاق تطبيق وحدود",
+   "bytes": 28992
+  },
+  {
+   "line": 15,
+   "file": "day03-line015.mp3",
+   "sentence_id": "zh-c2-day03-s15",
+   "zh": "理性的讨论应当就事论事，而非人身攻击。",
+   "pinyin": "Lǐxìng de tǎolùn yīngdāng jiù shìlùnshì, ér fēi rénshēn gōngjī.",
+   "ar": "النقاش العقلاني لازم يكون في الموضوع مش في الأشخاص",
+   "bytes": 36288
+  }
+ ]
+}

@@ -1,0 +1,143 @@
+{
+ "level": "c2",
+ "day": 1,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day01-line001.mp3",
+   "sentence_id": "zh-c2-day01-s01",
+   "zh": "这个词用在这里不够贴切，应当斟酌。",
+   "pinyin": "Zhège cíyòng zài zhèlǐ bú gòu tiēqiè, yīngdāng zhēnzhuó.",
+   "ar": "الكلمة دي مش مناسبة هنا، المفروض نراجعها",
+   "bytes": 28992
+  },
+  {
+   "line": 2,
+   "file": "day01-line002.mp3",
+   "sentence_id": "zh-c2-day01-s02",
+   "zh": "措辞的分寸往往决定了表达的效果。",
+   "pinyin": "Cuòcí de fēncùn wǎngwǎng juédìng le biǎodá de xiàoguǒ.",
+   "ar": "ميزان الصياغة غالبا بيحدد تأثير التعبير",
+   "bytes": 29568
+  },
+  {
+   "line": 3,
+   "file": "day01-line003.mp3",
+   "sentence_id": "zh-c2-day01-s03",
+   "zh": "在正式场合，用词必须严谨规范。",
+   "pinyin": "Zài zhèngshì chǎnghé, yòngcí bìxū yánjǐn guīfàn.",
+   "ar": "في المناسبات الرسمية، الألفاظ لازم تبقى دقيقة ومنضبطة",
+   "bytes": 30144
+  },
+  {
+   "line": 4,
+   "file": "day01-line004.mp3",
+   "sentence_id": "zh-c2-day01-s04",
+   "zh": "一词之差，谬以千里。",
+   "pinyin": "Yì cí zhī chà, miùyǐ qiānlǐ.",
+   "ar": "حرف واحد ممكن يبعدك آلاف الأميال عن الصواب",
+   "bytes": 22848
+  },
+  {
+   "line": 5,
+   "file": "day01-line005.mp3",
+   "sentence_id": "zh-c2-day01-s05",
+   "zh": "他的演讲言简意赅，没有一句废话。",
+   "pinyin": "Tā de yǎnjiǎng yánjiǎn yìgāi, méiyǒu yí jù fèihuà.",
+   "ar": "خطابه كان مختصر ومعبر، مفيش كلمة زيادة",
+   "bytes": 30912
+  },
+  {
+   "line": 6,
+   "file": "day01-line006.mp3",
+   "sentence_id": "zh-c2-day01-s06",
+   "zh": "模糊其辞只会引起不必要的误解。",
+   "pinyin": "Móhú qící zhǐhuì yǐnqǐ bú bìyào de wùjiě.",
+   "ar": "الكلام المبهم بيعمل سوء فهم ملوش لازمة",
+   "bytes": 28224
+  },
+  {
+   "line": 7,
+   "file": "day01-line007.mp3",
+   "sentence_id": "zh-c2-day01-s07",
+   "zh": "准确地传达意图是沟通的第一要务。",
+   "pinyin": "Zhǔnquè dì chuándá yìtú shì gōutōng de dì yí yào wù.",
+   "ar": "نقل المقصود بدقة هو أول مهمة في التواصل",
+   "bytes": 28992
+  },
+  {
+   "line": 8,
+   "file": "day01-line008.mp3",
+   "sentence_id": "zh-c2-day01-s08",
+   "zh": "这句话的弦外之音，你听懂了吗？",
+   "pinyin": "Zhèjù huà de xiánwài zhīyīn, nǐ tīngdǒng le ma?",
+   "ar": "المعنى الضمني للجملة دي، فهمته؟",
+   "bytes": 24768
+  },
+  {
+   "line": 9,
+   "file": "day01-line009.mp3",
+   "sentence_id": "zh-c2-day01-s09",
+   "zh": "写作时，每一个标点都值得推敲。",
+   "pinyin": "Xiězuò shí, měi yì ge biāodiǎn dōu zhíde tuīqiāo.",
+   "ar": "في الكتابة، كل علامة ترقيم تستاهل المراجعة",
+   "bytes": 29568
+  },
+  {
+   "line": 10,
+   "file": "day01-line010.mp3",
+   "sentence_id": "zh-c2-day01-s10",
+   "zh": "专业术语的使用要恰到好处，不可堆砌。",
+   "pinyin": "Zhuānyè shùyǔ de shǐyòng yào qiàdào hǎochù, bù kě duīqì.",
+   "ar": "استخدام المصطلحات المتخصصة لازم يكون في محله من غير تكديس",
+   "bytes": 31104
+  },
+  {
+   "line": 11,
+   "file": "day01-line011.mp3",
+   "sentence_id": "zh-c2-day01-s11",
+   "zh": "他的回答滴水不漏，堪称典范。",
+   "pinyin": "Tā de huídá dīshuǐ bùlòu, kānchēng diǎnfàn.",
+   "ar": "رده كان محكم من غير ثغرة، نموذج يحتذى",
+   "bytes": 26688
+  },
+  {
+   "line": 12,
+   "file": "day01-line012.mp3",
+   "sentence_id": "zh-c2-day01-s12",
+   "zh": "语义上的细微差别往往体现功力。",
+   "pinyin": "Yǔyìshàng de xìwēi chābié wǎngwǎng tǐxiàn gōnglì.",
+   "ar": "الفروق الدقيقة في المعنى بتبان فيها الحرفة",
+   "bytes": 29184
+  },
+  {
+   "line": 13,
+   "file": "day01-line013.mp3",
+   "sentence_id": "zh-c2-day01-s13",
+   "zh": "表达过于绝对，难免以偏概全。",
+   "pinyin": "Biǎodá guòyú juéduì, nánmiǎn yǐpiān gàiquán.",
+   "ar": "التعبير المطلق أوي لازم يقع في التعميم",
+   "bytes": 27264
+  },
+  {
+   "line": 14,
+   "file": "day01-line014.mp3",
+   "sentence_id": "zh-c2-day01-s14",
+   "zh": "善用委婉语，可以避免许多尴尬。",
+   "pinyin": "Shànyòng wěiwǎn yǔ, kěyǐ bìmiǎn xǔduō gāngà.",
+   "ar": "استخدام التلطيف في الكلام بيمنع مواقف محرجة كتير",
+   "bytes": 26112
+  },
+  {
+   "line": 15,
+   "file": "day01-line015.mp3",
+   "sentence_id": "zh-c2-day01-s15",
+   "zh": "文字功底深厚的人，落笔自然从容。",
+   "pinyin": "Wénzì gōngdǐ shēnhòu de rén, luòbǐ zìrán cóngróng.",
+   "ar": "اللي أساسه اللغوي عميق، بيكتب بثقة طبيعية",
+   "bytes": 29952
+  }
+ ]
+}
