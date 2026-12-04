@@ -1,0 +1,143 @@
+{
+ "level": "c2",
+ "day": 29,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day29-line001.mp3",
+   "sentence_id": "zh-c2-day29-s01",
+   "zh": "语言学习的终极目标是思维的自由。",
+   "pinyin": "Yǔyán xuéxí de zhōngjí mùbiāo shì sīwéi de zìyóu.",
+   "ar": "هدف تعلم اللغة النهائي هو حرية التفكير",
+   "bytes": 27072
+  },
+  {
+   "line": 2,
+   "file": "day29-line002.mp3",
+   "sentence_id": "zh-c2-day29-s02",
+   "zh": "真正的精通体现在对细节的把握上。",
+   "pinyin": "Zhēnzhèng de jīngtōng tǐxiàn zài duì xìjié de bǎ wò shàng.",
+   "ar": "الإتقان الحقيقي بيبان في التفاصيل",
+   "bytes": 28608
+  },
+  {
+   "line": 3,
+   "file": "day29-line003.mp3",
+   "sentence_id": "zh-c2-day29-s03",
+   "zh": "学习一门语言，就是打开一扇看世界的窗。",
+   "pinyin": "Xuéxí yì mén yǔyán, jiùshì dǎkāi yí shàn kàn shìjiè de chuāng.",
+   "ar": "تعلم لغة هو فتح شباك على العالم",
+   "bytes": 33024
+  },
+  {
+   "line": 4,
+   "file": "day29-line004.mp3",
+   "sentence_id": "zh-c2-day29-s04",
+   "zh": "语言的温度来自文化的厚度。",
+   "pinyin": "Yǔyán de wēndù láizì wénhuà de hòudù.",
+   "ar": "دفء اللغة من عمق الثقافة",
+   "bytes": 26112
+  },
+  {
+   "line": 5,
+   "file": "day29-line005.mp3",
+   "sentence_id": "zh-c2-day29-s05",
+   "zh": "坚持的力量胜过天赋。",
+   "pinyin": "Jiānchí de lìliàng shèngguò tiānfù.",
+   "ar": "قوة المثابرة بتغلب الموهبة",
+   "bytes": 21312
+  },
+  {
+   "line": 6,
+   "file": "day29-line006.mp3",
+   "sentence_id": "zh-c2-day29-s06",
+   "zh": "错误是最好的老师，只要你愿意面对。",
+   "pinyin": "Cuòwù shì zuìhǎo de lǎoshī, zhǐyào nǐ yuànyì miànduì.",
+   "ar": "الغلط أحسن معلم، لو مستعد تواجهه",
+   "bytes": 32832
+  },
+  {
+   "line": 7,
+   "file": "day29-line007.mp3",
+   "sentence_id": "zh-c2-day29-s07",
+   "zh": "流畅不等于准确，两者需要兼顾。",
+   "pinyin": "Liúchàng bù děngyú zhǔnquè, liǎngzhě xūyào jiāngù.",
+   "ar": "الطلاقة مش زي الدقة، ولازم الاتنين مع بعض",
+   "bytes": 30912
+  },
+  {
+   "line": 8,
+   "file": "day29-line008.mp3",
+   "sentence_id": "zh-c2-day29-s08",
+   "zh": "语言是活的，学习也应该是活的。",
+   "pinyin": "Yǔyán shì huó de, xuéxí yě yīnggāi shì huó de.",
+   "ar": "اللغة حية، والتعلم المفروض يبقى حي كمان",
+   "bytes": 29952
+  },
+  {
+   "line": 9,
+   "file": "day29-line009.mp3",
+   "sentence_id": "zh-c2-day29-s09",
+   "zh": "每天的积累终将汇聚成江海。",
+   "pinyin": "Měitiān de jīlěi zhōngjiāng huìjù chéng jiānghǎi.",
+   "ar": "تراكم كل يوم هيتجمع يوم ما يبقى بحر",
+   "bytes": 26688
+  },
+  {
+   "line": 10,
+   "file": "day29-line010.mp3",
+   "sentence_id": "zh-c2-day29-s10",
+   "zh": "理解一种语言，就是理解一种思维方式。",
+   "pinyin": "Lǐjiě yì zhǒng yǔyán, jiùshì lǐjiě yì zhǒng sīwéi fāngshì.",
+   "ar": "فهم لغة هو فهم طريقة تفكير",
+   "bytes": 30912
+  },
+  {
+   "line": 11,
+   "file": "day29-line011.mp3",
+   "sentence_id": "zh-c2-day29-s11",
+   "zh": "高级阶段的学习重在融会贯通。",
+   "pinyin": "Gāojí jiēduàn de xuéxí zhòngzài rónghuì guàntōng.",
+   "ar": "التعلم في المرحلة المتقدمة أساسه الربط بين كل الحاجات",
+   "bytes": 27072
+  },
+  {
+   "line": 12,
+   "file": "day29-line012.mp3",
+   "sentence_id": "zh-c2-day29-s12",
+   "zh": "语言的边界在哪里，世界就在哪里。",
+   "pinyin": "Yǔyán de biānjiè zài nǎlǐ, shìjiè jiù zài nǎlǐ.",
+   "ar": "حدود اللغة هي حدود العالم",
+   "bytes": 30912
+  },
+  {
+   "line": 13,
+   "file": "day29-line013.mp3",
+   "sentence_id": "zh-c2-day29-s13",
+   "zh": "学以致用，用以致学。",
+   "pinyin": "Xuéyǐ zhìyòng, yòng yǐzhì xué.",
+   "ar": "اتعلم علشان تستخدم، واستخدم علشان تتعلم",
+   "bytes": 22272
+  },
+  {
+   "line": 14,
+   "file": "day29-line014.mp3",
+   "sentence_id": "zh-c2-day29-s14",
+   "zh": "到达顶峰的路，从来没有捷径。",
+   "pinyin": "Dàodá dǐngfēng de lù, cónglái méiyǒu jiéjìng.",
+   "ar": "طريق القمة عمره ما كان فيه طرق مختصرة",
+   "bytes": 25344
+  },
+  {
+   "line": 15,
+   "file": "day29-line015.mp3",
+   "sentence_id": "zh-c2-day29-s15",
+   "zh": "旅程的结束，是另一段旅程的开始。",
+   "pinyin": "Lǚchéng de jiéshù, shì lìng yí duàn lǚchéng de kāishǐ.",
+   "ar": "نهاية الرحلة هي بداية رحلة تانية",
+   "bytes": 28992
+  }
+ ]
+}

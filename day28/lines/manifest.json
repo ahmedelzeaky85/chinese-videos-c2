@@ -1,0 +1,143 @@
+{
+ "level": "c2",
+ "day": 28,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day28-line001.mp3",
+   "sentence_id": "zh-c2-day28-s01",
+   "zh": "我们从哪里来，要到哪里去？",
+   "pinyin": "Wǒmen cóng nǎlǐ lái, yào dào nǎlǐ qù?",
+   "ar": "جينا منين ورايحين فين؟",
+   "bytes": 26688
+  },
+  {
+   "line": 2,
+   "file": "day28-line002.mp3",
+   "sentence_id": "zh-c2-day28-s02",
+   "zh": "宇宙有边界吗？边界之外又是什么？",
+   "pinyin": "Yǔzhòu yǒu biānjiè ma? Biānjiè zhīwài yòu shì shénme?",
+   "ar": "للكون حدود؟ وإيه اللي ورا الحدود؟",
+   "bytes": 31488
+  },
+  {
+   "line": 3,
+   "file": "day28-line003.mp3",
+   "sentence_id": "zh-c2-day28-s03",
+   "zh": "意识是大脑的产物，还是另有来源？",
+   "pinyin": "Yìshí shì dànǎo de chǎnwù, háishì lìngyǒu láiyuán?",
+   "ar": "الوعي نتاج المخ ولا ليه مصدر تاني؟",
+   "bytes": 28992
+  },
+  {
+   "line": 4,
+   "file": "day28-line004.mp3",
+   "sentence_id": "zh-c2-day28-s04",
+   "zh": "如果时间是幻觉，那什么才是真正存在的？",
+   "pinyin": "Rúguǒ shíjiān shì huànjué, nà shénme cái shì zhēnzhèng cúnzài de?",
+   "ar": "لو الزمن وهم، يبقى إيه الحقيقي؟",
+   "bytes": 33408
+  },
+  {
+   "line": 5,
+   "file": "day28-line005.mp3",
+   "sentence_id": "zh-c2-day28-s05",
+   "zh": "人类是宇宙中唯一的智慧生命吗？",
+   "pinyin": "Rénlèi shì yǔzhòu zhōng wéiyī de zhìhuì shēngmìng ma?",
+   "ar": "البشر هم الكائنات العاقلة الوحيدة في الكون؟",
+   "bytes": 22848
+  },
+  {
+   "line": 6,
+   "file": "day28-line006.mp3",
+   "sentence_id": "zh-c2-day28-s06",
+   "zh": "自由意志存在吗，还是一切都是命中注定？",
+   "pinyin": "Zìyóu yìzhì cúnzài ma, háishì yí qièdōushì mìngzhòng zhùdìng?",
+   "ar": "في إرادة حرة، ولا كل حاجة مقدرة؟",
+   "bytes": 32832
+  },
+  {
+   "line": 7,
+   "file": "day28-line007.mp3",
+   "sentence_id": "zh-c2-day28-s07",
+   "zh": "死亡之后还有意识吗？这是科学无法回答的问题。",
+   "pinyin": "Sǐwáng zhīhòu háiyǒu yìshí ma? Zhèshì kēxué wúfǎ huídá de wèntí.",
+   "ar": "في وعي بعد الموت؟ ده سؤال العلم مش قادر يجاوب عليه",
+   "bytes": 42432
+  },
+  {
+   "line": 8,
+   "file": "day28-line008.mp3",
+   "sentence_id": "zh-c2-day28-s08",
+   "zh": "数学是发明还是发现？",
+   "pinyin": "Shùxué shì fāmíng háishì fāxiàn?",
+   "ar": "الرياضيات اختراع ولا اكتشاف؟",
+   "bytes": 23424
+  },
+  {
+   "line": 9,
+   "file": "day28-line009.mp3",
+   "sentence_id": "zh-c2-day28-s09",
+   "zh": "如果宇宙是模拟的，我们能察觉吗？",
+   "pinyin": "Rúguǒ yǔzhòu shì mónǐ de, wǒmen néng chájué ma?",
+   "ar": "لو الكون محاكاة، نقدر نحس؟",
+   "bytes": 27264
+  },
+  {
+   "line": 10,
+   "file": "day28-line010.mp3",
+   "sentence_id": "zh-c2-day28-s10",
+   "zh": "美是客观存在，还是主观感受？",
+   "pinyin": "Měishì kèguān cúnzài, háishì zhǔguān gǎnshòu?",
+   "ar": "الجمال موجود موضوعيا ولا إحساس ذاتي؟",
+   "bytes": 31488
+  },
+  {
+   "line": 11,
+   "file": "day28-line011.mp3",
+   "sentence_id": "zh-c2-day28-s11",
+   "zh": "善恶的标准是谁制定的？",
+   "pinyin": "Shànè de biāozhǔn shì shuí zhìdìng de?",
+   "ar": "مين اللي حط معايير الخير والشر؟",
+   "bytes": 24192
+  },
+  {
+   "line": 12,
+   "file": "day28-line012.mp3",
+   "sentence_id": "zh-c2-day28-s12",
+   "zh": "文明的意义是什么？延续还是绽放？",
+   "pinyin": "Wénmíng de yìyì shì shénme? Yánxù háishì zhànfàng?",
+   "ar": "إيه معنى الحضارة؟ البقاء ولا الازدهار؟",
+   "bytes": 30912
+  },
+  {
+   "line": 13,
+   "file": "day28-line013.mp3",
+   "sentence_id": "zh-c2-day28-s13",
+   "zh": "记忆构成了自我，还是自我创造了记忆？",
+   "pinyin": "Jìyì gòuchéng le zìwǒ, háishì zìwǒ chuàngzào le jìyì?",
+   "ar": "الذاكرة بتصنع الذات ولا الذات بتصنع الذاكرة؟",
+   "bytes": 32832
+  },
+  {
+   "line": 14,
+   "file": "day28-line014.mp3",
+   "sentence_id": "zh-c2-day28-s14",
+   "zh": "语言无法表达的东西，真的存在吗？",
+   "pinyin": "Yǔyán wúfǎ biǎodá de dōngxī, zhēn de cúnzài ma?",
+   "ar": "اللي اللغة مبتقدرش تعبر عنه، موجود فعلا؟",
+   "bytes": 27264
+  },
+  {
+   "line": 15,
+   "file": "day28-line015.mp3",
+   "sentence_id": "zh-c2-day28-s15",
+   "zh": "人生的答案也许不在远方，而在追问的路上。",
+   "pinyin": "Rénshēng de dáàn yěxǔ bú zài yuǎnfāng, ér zài zhuīwèn de lùshàng.",
+   "ar": "إجابة الحياة ممكن مش بعيدة، ممكن في السؤال نفسه",
+   "bytes": 34368
+  }
+ ]
+}

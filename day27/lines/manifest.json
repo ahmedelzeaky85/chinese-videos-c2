@@ -1,0 +1,143 @@
+{
+ "level": "c2",
+ "day": 27,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day27-line001.mp3",
+   "sentence_id": "zh-c2-day27-s01",
+   "zh": "伟大的演讲能够改变历史的进程。",
+   "pinyin": "Wěidà de yǎnjiǎng nénggòu gǎibiàn lìshǐ de jìnchéng.",
+   "ar": "الخطاب العظيم بيقدر يغير مجرى التاريخ",
+   "bytes": 28992
+  },
+  {
+   "line": 2,
+   "file": "day27-line002.mp3",
+   "sentence_id": "zh-c2-day27-s02",
+   "zh": "演讲的开头必须在三十秒内抓住听众。",
+   "pinyin": "Yǎnjiǎng de kāitóu bìxū zài sānshímiǎo nèi zhuāzhù tīngzhòng.",
+   "ar": "بداية الخطاب لازم تمسك الجمهور في تلاتين ثانية",
+   "bytes": 28608
+  },
+  {
+   "line": 3,
+   "file": "day27-line003.mp3",
+   "sentence_id": "zh-c2-day27-s03",
+   "zh": "故事比数据更能打动人心。",
+   "pinyin": "Gùshì bǐ shùjù gèng néng dǎdòng rénxīn.",
+   "ar": "الحكاية بتأثر في القلوب أكتر من الأرقام",
+   "bytes": 27072
+  },
+  {
+   "line": 4,
+   "file": "day27-line004.mp3",
+   "sentence_id": "zh-c2-day27-s04",
+   "zh": "肢体语言传递的信息比言语更多。",
+   "pinyin": "Zhītǐ yǔyán chuándì de xìnxī bǐ yányǔ gèng duō.",
+   "ar": "لغة الجسد بتوصل أكتر من الكلام",
+   "bytes": 30528
+  },
+  {
+   "line": 5,
+   "file": "day27-line005.mp3",
+   "sentence_id": "zh-c2-day27-s05",
+   "zh": "停顿是演讲中最被低估的技巧。",
+   "pinyin": "Tíngdùn shì yǎnjiǎng zhōng zuì bèi dīgū de jìqiǎo.",
+   "ar": "الوقفة أكتر مهارة مستهان بيها في الخطابة",
+   "bytes": 26304
+  },
+  {
+   "line": 6,
+   "file": "day27-line006.mp3",
+   "sentence_id": "zh-c2-day27-s06",
+   "zh": "演讲者必须了解听众的需求。",
+   "pinyin": "Yǎnjiǎngzhě bìxū liǎojiě tīngzhòng de xūqiú.",
+   "ar": "الخطيب لازم يعرف محتاجين جمهوره إيه",
+   "bytes": 28224
+  },
+  {
+   "line": 7,
+   "file": "day27-line007.mp3",
+   "sentence_id": "zh-c2-day27-s07",
+   "zh": "真诚是演讲最动人的底色。",
+   "pinyin": "Zhēnchéng shì yǎnjiǎng zuì dòngrén de dǐsè.",
+   "ar": "الصدق هو أجمل لون في الخطاب",
+   "bytes": 25728
+  },
+  {
+   "line": 8,
+   "file": "day27-line008.mp3",
+   "sentence_id": "zh-c2-day27-s08",
+   "zh": "好的演讲像登山，要有节奏和张力。",
+   "pinyin": "Hǎo de yǎnjiǎng xiàng dēngshān, yào yǒu jiézòu hé zhānglì.",
+   "ar": "الخطاب الكويس زي تسلق الجبل، محتاج إيقاع وشد",
+   "bytes": 32064
+  },
+  {
+   "line": 9,
+   "file": "day27-line009.mp3",
+   "sentence_id": "zh-c2-day27-s09",
+   "zh": "怯场是人之常情，关键是学会驾驭。",
+   "pinyin": "Qièchǎng shì rénzhī chángqíng, guānjiàn shì xuéhuì jiàyù.",
+   "ar": "التوتر قبل الكلام طبيعي، المهم تتعلم تسيطر عليه",
+   "bytes": 28992
+  },
+  {
+   "line": 10,
+   "file": "day27-line010.mp3",
+   "sentence_id": "zh-c2-day27-s10",
+   "zh": "排比句能够增强演讲的气势。",
+   "pinyin": "Páibǐjù nénggòu zēngqiáng yǎnjiǎng de qìshì.",
+   "ar": "جمل التوازي بتزود قوة الخطاب",
+   "bytes": 30144
+  },
+  {
+   "line": 11,
+   "file": "day27-line011.mp3",
+   "sentence_id": "zh-c2-day27-s11",
+   "zh": "结尾的升华能让演讲余音绕梁。",
+   "pinyin": "Jiéwěi de shēnghuá néng ràng yǎnjiǎng yúyīn ràoliáng.",
+   "ar": "ذروة الختام بتخلي صدى الخطاب يفضل",
+   "bytes": 27264
+  },
+  {
+   "line": 12,
+   "file": "day27-line012.mp3",
+   "sentence_id": "zh-c2-day27-s12",
+   "zh": "即兴演讲考验的是平时的积累。",
+   "pinyin": "Jíxìng yǎnjiǎng kǎoyàn de shì píngshí de jīlěi.",
+   "ar": "الارتجال بيختبر اللي جمعته قبل كده",
+   "bytes": 28608
+  },
+  {
+   "line": 13,
+   "file": "day27-line013.mp3",
+   "sentence_id": "zh-c2-day27-s13",
+   "zh": "眼神交流是与听众建立连接的桥梁。",
+   "pinyin": "Yǎnshén jiāoliú shì yǔ tīngzhòng jiànlì liánjiē de qiáoliáng.",
+   "ar": "التواصل بالنظرات جسر بينك وبين الجمهور",
+   "bytes": 30912
+  },
+  {
+   "line": 14,
+   "file": "day27-line014.mp3",
+   "sentence_id": "zh-c2-day27-s14",
+   "zh": "幽默的开场白能迅速拉近与听众的距离。",
+   "pinyin": "Yōumò de kāi chǎngbái néng xùnsù lājìn yǔ tīngzhòng de jùlí.",
+   "ar": "البداية المضحكة بتقربك من الجمهور بسرعة",
+   "bytes": 31872
+  },
+  {
+   "line": 15,
+   "file": "day27-line015.mp3",
+   "sentence_id": "zh-c2-day27-s15",
+   "zh": "演讲的最高境界是让听众觉得你在和他一个人说话。",
+   "pinyin": "Yǎnjiǎng de zuì gāo jìngjiè shì ràng tīngzhòng juéde nǐ zài hé tā yì ge rén shuōhuà.",
+   "ar": "قمة الخطابة إن كل مستمع يحس إنك بتكلمه هو بس",
+   "bytes": 41088
+  }
+ ]
+}
