@@ -1,0 +1,143 @@
+{
+ "level": "c2",
+ "day": 20,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day20-line001.mp3",
+   "sentence_id": "zh-c2-day20-s01",
+   "zh": "语言是思想的外壳，也是文化的载体。",
+   "pinyin": "Yǔyán shì sīxiǎng de wàiké, yě shì wénhuà de zàitǐ.",
+   "ar": "اللغة قشرة الفكر وحاملة الثقافة",
+   "bytes": 32832
+  },
+  {
+   "line": 2,
+   "file": "day20-line002.mp3",
+   "sentence_id": "zh-c2-day20-s02",
+   "zh": "网络语言丰富了表达，也稀释了规范。",
+   "pinyin": "Wǎngluò yǔyán fēngfù le biǎodá, yě xīshì le guīfàn.",
+   "ar": "لغة النت غنت التعبير، بس خففت من الالتزام بالقواعد",
+   "bytes": 31488
+  },
+  {
+   "line": 3,
+   "file": "day20-line003.mp3",
+   "sentence_id": "zh-c2-day20-s03",
+   "zh": "一种语言的消失，意味着一种世界观的消亡。",
+   "pinyin": "Yì zhǒng yǔyán de xiāoshī, yìwèizhe yì zhǒng shìjièguān de xiāowáng.",
+   "ar": "اختفاء لغة معناه موت رؤية للعالم",
+   "bytes": 35712
+  },
+  {
+   "line": 4,
+   "file": "day20-line004.mp3",
+   "sentence_id": "zh-c2-day20-s04",
+   "zh": "方言是地域文化的活化石。",
+   "pinyin": "Fāngyán shì dìyù wénhuà de huóhuàshí.",
+   "ar": "اللهجات حفريات حية للثقافات المحلية",
+   "bytes": 28608
+  },
+  {
+   "line": 5,
+   "file": "day20-line005.mp3",
+   "sentence_id": "zh-c2-day20-s05",
+   "zh": "翻译不仅是语言的转换，更是文化的传递。",
+   "pinyin": "Fānyì bù jǐn shì yǔyán de zhuǎnhuàn, gèng shì wénhuà de chuándì.",
+   "ar": "الترجمة مش بس تحويل كلام، دي نقل ثقافة",
+   "bytes": 30912
+  },
+  {
+   "line": 6,
+   "file": "day20-line006.mp3",
+   "sentence_id": "zh-c2-day20-s06",
+   "zh": "语言的边界即世界的边界。",
+   "pinyin": "Yǔyán de biānjiè jí shìjiè de biānjiè.",
+   "ar": "حدود لغتك هي حدود عالمك",
+   "bytes": 26112
+  },
+  {
+   "line": 7,
+   "file": "day20-line007.mp3",
+   "sentence_id": "zh-c2-day20-s07",
+   "zh": "委婉语反映了一个社会的禁忌。",
+   "pinyin": "Wěiwǎn yǔ fǎnyìng le yì ge shèhuì de jìnjì.",
+   "ar": "التلطيف في الكلام بيعكس محظورات المجتمع",
+   "bytes": 25728
+  },
+  {
+   "line": 8,
+   "file": "day20-line008.mp3",
+   "sentence_id": "zh-c2-day20-s08",
+   "zh": "语言的演变不以人的意志为转移。",
+   "pinyin": "Yǔyán de yǎnbiàn bù yǐ rén de yìzhì wèi zhuǎnyí.",
+   "ar": "تطور اللغة مش بيتوقف على رغبة حد",
+   "bytes": 25728
+  },
+  {
+   "line": 9,
+   "file": "day20-line009.mp3",
+   "sentence_id": "zh-c2-day20-s09",
+   "zh": "掌握多种语言就是拥有多个灵魂。",
+   "pinyin": "Zhǎngwò duōzhǒng yǔyán jiùshì yōngyǒu duō ge línghún.",
+   "ar": "اللي بيتكلم لغات كتير كأنه عنده أرواح متعددة",
+   "bytes": 29952
+  },
+  {
+   "line": 10,
+   "file": "day20-line010.mp3",
+   "sentence_id": "zh-c2-day20-s10",
+   "zh": "文字改革应当尊重语言的自然规律。",
+   "pinyin": "Wénzì gǎigé yīngdāng zūnzhòng yǔyán de zìrán guīlǜ.",
+   "ar": "إصلاح الكتابة لازم يحترم قوانين اللغة الطبيعية",
+   "bytes": 28608
+  },
+  {
+   "line": 11,
+   "file": "day20-line011.mp3",
+   "sentence_id": "zh-c2-day20-s11",
+   "zh": "外来词的涌入是语言活力的表现。",
+   "pinyin": "Wàiláicí de yǒngrù shì yǔyán huólì de biǎoxiàn.",
+   "ar": "دخول الكلمات الأجنبية علامة حيوية للغة",
+   "bytes": 27264
+  },
+  {
+   "line": 12,
+   "file": "day20-line012.mp3",
+   "sentence_id": "zh-c2-day20-s12",
+   "zh": "隐喻不仅是修辞，更是思维方式。",
+   "pinyin": "Yǐnyù bù jǐn shì xiūcí, gèng shì sīwéi fāngshì.",
+   "ar": "الاستعارة مش بس أسلوب، دي طريقة تفكير",
+   "bytes": 29568
+  },
+  {
+   "line": 13,
+   "file": "day20-line013.mp3",
+   "sentence_id": "zh-c2-day20-s13",
+   "zh": "语言规定了我们的思维范畴。",
+   "pinyin": "Yǔyán guīdìng le wǒmen de sīwéi fànchóu.",
+   "ar": "اللغة بتحدد فئات تفكيرنا",
+   "bytes": 25344
+  },
+  {
+   "line": 14,
+   "file": "day20-line014.mp3",
+   "sentence_id": "zh-c2-day20-s14",
+   "zh": "保护濒危语言就是保护人类的多样性。",
+   "pinyin": "Bǎohù bīnwēi yǔyán jiùshì bǎohù rénlèi de duōyàngxìng.",
+   "ar": "حماية اللغات المهددة هي حماية تنوع البشر",
+   "bytes": 32832
+  },
+  {
+   "line": 15,
+   "file": "day20-line015.mp3",
+   "sentence_id": "zh-c2-day20-s15",
+   "zh": "语用失误往往比语法错误更致命。",
+   "pinyin": "Yǔyòng shīwù wǎngwǎng bǐ yǔfǎ cuòwù gèng zhìmìng.",
+   "ar": "غلطة الاستخدام أخطر من غلطة القواعد",
+   "bytes": 28608
+  }
+ ]
+}

@@ -1,0 +1,143 @@
+{
+ "level": "c2",
+ "day": 17,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day17-line001.mp3",
+   "sentence_id": "zh-c2-day17-s01",
+   "zh": "技术的发展跑在了伦理的前面，这令人担忧。",
+   "pinyin": "Jìshù de fāzhǎn pǎo zài le lúnlǐ de qiánmiàn, zhè lìngrén dānyōu.",
+   "ar": "التكنولوجيا سبقت الأخلاق، وده مقلق",
+   "bytes": 35328
+  },
+  {
+   "line": 2,
+   "file": "day17-line002.mp3",
+   "sentence_id": "zh-c2-day17-s02",
+   "zh": "企业的社会责任不只是捐款，更是守法经营。",
+   "pinyin": "Qǐyè de shèhuì zérèn bù zhǐshì juānkuǎn, gèng shì shǒufǎ jīngyíng.",
+   "ar": "مسؤولية الشركة الاجتماعية مش بس تبرعات، هي إدارة شريفة",
+   "bytes": 34752
+  },
+  {
+   "line": 3,
+   "file": "day17-line003.mp3",
+   "sentence_id": "zh-c2-day17-s03",
+   "zh": "医生的天职是救死扶伤，而非追逐利益。",
+   "pinyin": "Yīshēng de tiānzhí shì jiùsǐ fúshāng, ér fēi zhuīzhú lìyì.",
+   "ar": "رسالة الدكتور إنقاذ الناس مش جمع الفلوس",
+   "bytes": 34752
+  },
+  {
+   "line": 4,
+   "file": "day17-line004.mp3",
+   "sentence_id": "zh-c2-day17-s04",
+   "zh": "能力越大，责任越大。",
+   "pinyin": "Nénglì yuèdà, zérèn yuèdà.",
+   "ar": "القدرة الأكبر معناها مسؤولية أكبر",
+   "bytes": 20928
+  },
+  {
+   "line": 5,
+   "file": "day17-line005.mp3",
+   "sentence_id": "zh-c2-day17-s05",
+   "zh": "沉默的大多数也是一种共谋。",
+   "pinyin": "Chénmò de dàduōshù yě shì yì zhǒng gòngmóu.",
+   "ar": "سكوت الأغلبية مشاركة في الجرم",
+   "bytes": 24192
+  },
+  {
+   "line": 6,
+   "file": "day17-line006.mp3",
+   "sentence_id": "zh-c2-day17-s06",
+   "zh": "我们不仅对自己负责，也对后代负责。",
+   "pinyin": "Wǒmen bù jǐn duì zìjǐ fùzé, yě duì hòudài fùzé.",
+   "ar": "إحنا مسؤولين مش بس عن نفسنا، كمان عن الأجيال الجاية",
+   "bytes": 28032
+  },
+  {
+   "line": 7,
+   "file": "day17-line007.mp3",
+   "sentence_id": "zh-c2-day17-s07",
+   "zh": "诚信的成本很低，失信的代价很高。",
+   "pinyin": "Chéngxìn de chéngběn hěn dī, shīxìn de dàijià hěn gāo.",
+   "ar": "الأمانة رخيصة، بس فقدانها غالي",
+   "bytes": 28032
+  },
+  {
+   "line": 8,
+   "file": "day17-line008.mp3",
+   "sentence_id": "zh-c2-day17-s08",
+   "zh": "环境问题本质上是伦理问题。",
+   "pinyin": "Huánjìng wèntí běnzhì shàng shì lúnlǐ wèntí.",
+   "ar": "قضية البيئة في جوهرها قضية أخلاقية",
+   "bytes": 25152
+  },
+  {
+   "line": 9,
+   "file": "day17-line009.mp3",
+   "sentence_id": "zh-c2-day17-s09",
+   "zh": "安乐死的争议考验着人类的伦理底线。",
+   "pinyin": "Ānlèsǐ de zhēngyì kǎoyàn zhe rénlèi de lúnlǐ dǐxiàn.",
+   "ar": "جدل القتل الرحيم بيختبر الحدود الأخلاقية للبشر",
+   "bytes": 29184
+  },
+  {
+   "line": 10,
+   "file": "day17-line010.mp3",
+   "sentence_id": "zh-c2-day17-s10",
+   "zh": "知情同意是医学伦理的基本原则。",
+   "pinyin": "Zhīqíng tóngyì shì yīxué lúnlǐ de jīběn yuánzé.",
+   "ar": "الموافقة المستنيرة مبدأ أساسي في أخلاقيات الطب",
+   "bytes": 28992
+  },
+  {
+   "line": 11,
+   "file": "day17-line011.mp3",
+   "sentence_id": "zh-c2-day17-s11",
+   "zh": "科学家的研究成果可能被滥用，他们有责任发声。",
+   "pinyin": "Kēxuéjiā de yánjiū chéngguǒ kěnéng bèi lànyòng, tāmen yǒu zérèn fāshēng.",
+   "ar": "أبحاث العالم ممكن تتساء استخدامها، وعليه مسؤولية يتكلم",
+   "bytes": 37824
+  },
+  {
+   "line": 12,
+   "file": "day17-line012.mp3",
+   "sentence_id": "zh-c2-day17-s12",
+   "zh": "媒体的责任是报道真相，而不是制造轰动。",
+   "pinyin": "Méitǐ de zérèn shì bàodào zhēnxiàng, ér bú shì zhìzào hōngdòng.",
+   "ar": "مسؤولية الإعلام نقل الحقيقة مش عمل إثارة",
+   "bytes": 31488
+  },
+  {
+   "line": 13,
+   "file": "day17-line013.mp3",
+   "sentence_id": "zh-c2-day17-s13",
+   "zh": "人工智能的决策应当接受伦理审查。",
+   "pinyin": "Réngōng zhìnéng de juécè yīngdāng jiēshòu lúnlǐ shěnchá.",
+   "ar": "قرارات الذكاء الاصطناعي لازم تتعرض لمراجعة أخلاقية",
+   "bytes": 33792
+  },
+  {
+   "line": 14,
+   "file": "day17-line014.mp3",
+   "sentence_id": "zh-c2-day17-s14",
+   "zh": "慈善不应成为作秀的道具。",
+   "pinyin": "Císhàn bù yīng chéngwéi zuòxiù de dàojù.",
+   "ar": "الخير مينفعش يبقى أداة استعراض",
+   "bytes": 23424
+  },
+  {
+   "line": 15,
+   "file": "day17-line015.mp3",
+   "sentence_id": "zh-c2-day17-s15",
+   "zh": "责任与自由是一枚硬币的两面。",
+   "pinyin": "Zérèn yǔ zìyóu shì yì méi yìngbì de liǎngmiàn.",
+   "ar": "المسؤولية والحرية وشين لعملة واحدة",
+   "bytes": 28992
+  }
+ ]
+}

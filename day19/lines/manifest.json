@@ -1,0 +1,143 @@
+{
+ "level": "c2",
+ "day": 19,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day19-line001.mp3",
+   "sentence_id": "zh-c2-day19-s01",
+   "zh": "艺术批评应当帮助观众理解作品，而非炫技。",
+   "pinyin": "Yìshù pīpíng yīngdāng bāngzhù guānzhòng lǐjiě zuòpǐn, ér fēi xuànjì.",
+   "ar": "النقد الفني لازم يساعد المشاهد يفهم العمل مش يستعرض",
+   "bytes": 37632
+  },
+  {
+   "line": 2,
+   "file": "day19-line002.mp3",
+   "sentence_id": "zh-c2-day19-s02",
+   "zh": "美有客观标准吗？这是一个古老的问题。",
+   "pinyin": "Měiyǒu kèguān biāozhǔn ma? Zhè shì yì ge gǔlǎo de wèntí.",
+   "ar": "هل للجمال معايير موضوعية؟ ده سؤال قديم",
+   "bytes": 31104
+  },
+  {
+   "line": 3,
+   "file": "day19-line003.mp3",
+   "sentence_id": "zh-c2-day19-s03",
+   "zh": "伟大的艺术作品总能在不同时代引起共鸣。",
+   "pinyin": "Wěidà de yìshù zuòpǐn zǒngnéng zài bù tóng shídài yǐnqǐ gòngmíng.",
+   "ar": "الأعمال الفنية العظيمة بتحصل على صدى في كل عصر",
+   "bytes": 33024
+  },
+  {
+   "line": 4,
+   "file": "day19-line004.mp3",
+   "sentence_id": "zh-c2-day19-s04",
+   "zh": "批评家不应当是艺术家的敌人，而是对话者。",
+   "pinyin": "Pīpíngjiā bù yīngdāng shì yìshùjiā de dírén, érshì duì huàzhě.",
+   "ar": "الناقد مش عدو الفنان، ده محاوره",
+   "bytes": 33984
+  },
+  {
+   "line": 5,
+   "file": "day19-line005.mp3",
+   "sentence_id": "zh-c2-day19-s05",
+   "zh": "先锋艺术挑战了人们的审美惯性。",
+   "pinyin": "Xiān fēng yìshù tiǎozhàn le rénmen de shěnměi guànxìng.",
+   "ar": "الفن الطليعي بيتحدى عادات الذوق عند الناس",
+   "bytes": 25728
+  },
+  {
+   "line": 6,
+   "file": "day19-line006.mp3",
+   "sentence_id": "zh-c2-day19-s06",
+   "zh": "一部电影的成功不能只用票房来衡量。",
+   "pinyin": "Yí bù diànyǐng de chénggōng bùnéng zhǐyòng piàofáng lái héngliáng.",
+   "ar": "نجاح الفيلم ميتقاسش بالإيرادات بس",
+   "bytes": 31104
+  },
+  {
+   "line": 7,
+   "file": "day19-line007.mp3",
+   "sentence_id": "zh-c2-day19-s07",
+   "zh": "真正的艺术家敢于冒犯平庸。",
+   "pinyin": "Zhēnzhèng de yìshùjiā gǎnyú màofàn píngyōng.",
+   "ar": "الفنان الحقيقي عنده الجرأة يتحدى العادي",
+   "bytes": 25152
+  },
+  {
+   "line": 8,
+   "file": "day19-line008.mp3",
+   "sentence_id": "zh-c2-day19-s08",
+   "zh": "观众也是艺术作品的共同创作者。",
+   "pinyin": "Guānzhòng yě shì yìshù zuòpǐn de gòngtóng chuàngzuòzhě.",
+   "ar": "المشاهد كمان شريك في صناعة العمل الفني",
+   "bytes": 28224
+  },
+  {
+   "line": 9,
+   "file": "day19-line009.mp3",
+   "sentence_id": "zh-c2-day19-s09",
+   "zh": "艺术的价值不能用金钱来衡量。",
+   "pinyin": "Yìshù de jiàzhí bùnéng yòng jīnqián lái héngliáng.",
+   "ar": "قيمة الفن ميتقاسش بالفلوس",
+   "bytes": 24384
+  },
+  {
+   "line": 10,
+   "file": "day19-line010.mp3",
+   "sentence_id": "zh-c2-day19-s10",
+   "zh": "庸俗化是当代艺术面临的最大威胁。",
+   "pinyin": "Yōngsúhuà shì dāngdài yìshù miànlín de zuì dà wēixié.",
+   "ar": "الابتذال أكبر تهديد للفن المعاصر",
+   "bytes": 27072
+  },
+  {
+   "line": 11,
+   "file": "day19-line011.mp3",
+   "sentence_id": "zh-c2-day19-s11",
+   "zh": "批评家应当诚实，即使诚实会得罪人。",
+   "pinyin": "Pīpíngjiā yīngdāng chéngshí, jíshǐ chéngshí huì dézuìrén.",
+   "ar": "الناقد لازم يكون صادق حتى لو الصدق هيزعل ناس",
+   "bytes": 33792
+  },
+  {
+   "line": 12,
+   "file": "day19-line012.mp3",
+   "sentence_id": "zh-c2-day19-s12",
+   "zh": "经典之所以为经典，是因为它经得起重读。",
+   "pinyin": "Jīngdiǎn zhīsuǒyǐ wèi jīngdiǎn, shìyīnwèi tā jīngdeqǐ chóngdú.",
+   "ar": "الكلاسيكي كلاسيكي علشان بيستحمل إعادة القراية",
+   "bytes": 29952
+  },
+  {
+   "line": 13,
+   "file": "day19-line013.mp3",
+   "sentence_id": "zh-c2-day19-s13",
+   "zh": "艺术市场的泡沫扭曲了创作的方向。",
+   "pinyin": "Yìshù shìchǎng de pàomò niǔqū le chuàngzuò de fāngxiàng.",
+   "ar": "فقاعة سوق الفن بتشوه اتجاه الإبداع",
+   "bytes": 32832
+  },
+  {
+   "line": 14,
+   "file": "day19-line014.mp3",
+   "sentence_id": "zh-c2-day19-s14",
+   "zh": "大众文化与精英文化并非水火不容。",
+   "pinyin": "Dàzhòng wénhuà yǔ jīngyīng wénhuà bìngfēi shuǐhuǒ bùróng.",
+   "ar": "ثقافة الجماهير وثقافة النخبة مش أعداء",
+   "bytes": 32064
+  },
+  {
+   "line": 15,
+   "file": "day19-line015.mp3",
+   "sentence_id": "zh-c2-day19-s15",
+   "zh": "审美教育应当成为国民教育的一部分。",
+   "pinyin": "Shěnměi jiàoyù yīngdāng chéngwéi guómín jiàoyù de yí bùfèn.",
+   "ar": "التربية الجمالية المفروض تبقى جزء من التعليم العام",
+   "bytes": 27264
+  }
+ ]
+}

@@ -1,0 +1,143 @@
+{
+ "level": "c2",
+ "day": 16,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day16-line001.mp3",
+   "sentence_id": "zh-c2-day16-s01",
+   "zh": "评论的价值在于提供独特的视角。",
+   "pinyin": "Pínglùn de jiàzhí zài yú tígōng dútè de shìjiǎo.",
+   "ar": "قيمة المقال في إنه بيقدم زاوية مختلفة",
+   "bytes": 26688
+  },
+  {
+   "line": 2,
+   "file": "day16-line002.mp3",
+   "sentence_id": "zh-c2-day16-s02",
+   "zh": "好的社论能够引领社会的讨论。",
+   "pinyin": "Hǎo de shèlùn nénggòu yǐnlǐng shèhuì de tǎolùn.",
+   "ar": "الافتتاحية الكويسة بتقود نقاش المجتمع",
+   "bytes": 24384
+  },
+  {
+   "line": 3,
+   "file": "day16-line003.mp3",
+   "sentence_id": "zh-c2-day16-s03",
+   "zh": "观点可以多元，但事实必须尊重。",
+   "pinyin": "Guāndiǎn kěyǐ duōyuán, dàn shìshí bìxū zūnzhòng.",
+   "ar": "الآراء ممكن تتنوع، بس الحقايق لازم تتحترم",
+   "bytes": 28608
+  },
+  {
+   "line": 4,
+   "file": "day16-line004.mp3",
+   "sentence_id": "zh-c2-day16-s04",
+   "zh": "评论员应当有独立的人格和清醒的头脑。",
+   "pinyin": "Pínglùnyuán yīngdāng yǒu dúlì de réngé hé qīngxǐng de tóunǎo.",
+   "ar": "المعلق لازم يكون مستقل وصاحي",
+   "bytes": 34368
+  },
+  {
+   "line": 5,
+   "file": "day16-line005.mp3",
+   "sentence_id": "zh-c2-day16-s05",
+   "zh": "一篇有分量的评论往往直指问题的本质。",
+   "pinyin": "Yì piān yǒu fènliàng de pínglùn wǎngwǎng zhízhǐ wèntí de běnzhì.",
+   "ar": "المقال المحترم بيصوب على جوهر المشكلة",
+   "bytes": 33408
+  },
+  {
+   "line": 6,
+   "file": "day16-line006.mp3",
+   "sentence_id": "zh-c2-day16-s06",
+   "zh": "专栏作家的笔，既有温度又有锋芒。",
+   "pinyin": "Zhuānlán zuòjiā de bǐ, jìyǒu wēndù yòu yǒu fēngmáng.",
+   "ar": "قلم كاتب العمود فيه دفء وفيه حدة",
+   "bytes": 34944
+  },
+  {
+   "line": 7,
+   "file": "day16-line007.mp3",
+   "sentence_id": "zh-c2-day16-s07",
+   "zh": "评论不是情绪的宣泄，而是理性的表达。",
+   "pinyin": "Pínglùn bú shì qíngxù de xuānxiè, érshì lǐxìng de biǎodá.",
+   "ar": "المقال مش تفريغ مشاعر، ده تعبير عقلاني",
+   "bytes": 30144
+  },
+  {
+   "line": 8,
+   "file": "day16-line008.mp3",
+   "sentence_id": "zh-c2-day16-s08",
+   "zh": "标题党是对读者的不尊重。",
+   "pinyin": "Biāotí dǎng shì duì dúzhě de bù zūnzhòng.",
+   "ar": "العناوين المضللة عدم احترام للقارئ",
+   "bytes": 21504
+  },
+  {
+   "line": 9,
+   "file": "day16-line009.mp3",
+   "sentence_id": "zh-c2-day16-s09",
+   "zh": "舆论监督是社会进步的重要力量。",
+   "pinyin": "Yúlùn jiāndū shì shèhuì jìnbù de zhòngyào lìliàng.",
+   "ar": "رقابة الرأي العام قوة مهمة لتقدم المجتمع",
+   "bytes": 30912
+  },
+  {
+   "line": 10,
+   "file": "day16-line010.mp3",
+   "sentence_id": "zh-c2-day16-s10",
+   "zh": "写作之前，先想清楚你的立场。",
+   "pinyin": "Xiězuò zhīqián, xiān xiǎng qīngchǔ nǐ de lìchǎng.",
+   "ar": "قبل ما تكتب، حدد موقفك الأول",
+   "bytes": 25728
+  },
+  {
+   "line": 11,
+   "file": "day16-line011.mp3",
+   "sentence_id": "zh-c2-day16-s11",
+   "zh": "数据让观点更有说服力。",
+   "pinyin": "Shùjù ràng guāndiǎn gèng yǒu shuō fúlì.",
+   "ar": "البيانات بتخلي الرأي أقنع",
+   "bytes": 22464
+  },
+  {
+   "line": 12,
+   "file": "day16-line012.mp3",
+   "sentence_id": "zh-c2-day16-s12",
+   "zh": "批评的目的是建设，而不是破坏。",
+   "pinyin": "Pīpíng de mù de shì jiànshè, ér bú shì pòhuài.",
+   "ar": "هدف النقد البناء مش الهدم",
+   "bytes": 31488
+  },
+  {
+   "line": 13,
+   "file": "day16-line013.mp3",
+   "sentence_id": "zh-c2-day16-s13",
+   "zh": "回声室效应让不同声音越来越难以被听见。",
+   "pinyin": "Huíshēng shì xiàoyìng ràng bù tóng shēngyīn yuèláiyuè nányǐ bèi tīngjiàn.",
+   "ar": "تأثير غرفة الصدى بيخلي الأصوات المختلفة صعب تتسمع",
+   "bytes": 33024
+  },
+  {
+   "line": 14,
+   "file": "day16-line014.mp3",
+   "sentence_id": "zh-c2-day16-s14",
+   "zh": "优秀的评论文章经得起时间的检验。",
+   "pinyin": "Yōuxiù de pínglùn wénzhāng jīngdeqǐ shíjiān de jiǎnyàn.",
+   "ar": "المقال الممتاز بيصمد قدام الزمن",
+   "bytes": 28224
+  },
+  {
+   "line": 15,
+   "file": "day16-line015.mp3",
+   "sentence_id": "zh-c2-day16-s15",
+   "zh": "知识分子应当是社会良知的守护者。",
+   "pinyin": "Zhīshí fènzǐ yīngdāng shì shèhuì liángzhī de shǒuhùzhě.",
+   "ar": "المثقف المفروض يبقى حارس ضمير المجتمع",
+   "bytes": 30912
+  }
+ ]
+}

@@ -1,0 +1,188 @@
+{
+ "level": "c2",
+ "day": 18,
+ "count": 20,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day18-line001.mp3",
+   "sentence_id": "zh-c2-day18-s01",
+   "zh": "欧麦尔，你听说过「决策疲劳」吗？",
+   "pinyin": "Ōumàiěr, nǐ tīngshuō guò 「 juécè píláo 」 ma?",
+   "ar": "عمر، سمعت عن حاجة اسمها إرهاق القرار؟",
+   "bytes": 27072
+  },
+  {
+   "line": 2,
+   "file": "day18-line002.mp3",
+   "sentence_id": "zh-c2-day18-s02",
+   "zh": "听说过，就是做决定做多了，判断力会下降。",
+   "pinyin": "Tīngshuō guò, jiùshì zuò juédìng zuò duō le, pànduànlì huì xiàjiàng.",
+   "ar": "سمعت، يعني لما تاخد قرارات كتير، حكمك بيقل",
+   "bytes": 34752
+  },
+  {
+   "line": 3,
+   "file": "day18-line003.mp3",
+   "sentence_id": "zh-c2-day18-s03",
+   "zh": "对，心理学家说人每天的决策力是有限的。",
+   "pinyin": "Duì, xīnlǐ xuéjiā shuō rén měitiān de juécè lìshì yǒu xiàn de.",
+   "ar": "أيوه، علماء النفس بيقولوا إن طاقة القرار اليومية محدودة",
+   "bytes": 39552
+  },
+  {
+   "line": 4,
+   "file": "day18-line004.mp3",
+   "sentence_id": "zh-c2-day18-s04",
+   "zh": "这解释了我为什么一到晚上就乱买东西。",
+   "pinyin": "Zhè jiěshì le wǒ wèishénme yí dào wǎnshàng jiù luàn mǎi dōngxī.",
+   "ar": "ده بيفسر ليه بشتري حاجات عشوائي بالليل",
+   "bytes": 27648
+  },
+  {
+   "line": 5,
+   "file": "day18-line005.mp3",
+   "sentence_id": "zh-c2-day18-s05",
+   "zh": "哈哈，那不是你的错，是大脑的错。",
+   "pinyin": "Hāhā, nà bú shì nǐ de cuò, shì dànǎo de cuò.",
+   "ar": "ههه، ده مش غلطتك، غلطة مخك",
+   "bytes": 29568
+  },
+  {
+   "line": 6,
+   "file": "day18-line006.mp3",
+   "sentence_id": "zh-c2-day18-s06",
+   "zh": "乔布斯总穿同样的衣服，就是为了省决策力。",
+   "pinyin": "Qiáobùsī zǒngchuān tóngyàng de yīfú, jiùshì wèi le shěng juécè lì.",
+   "ar": "ستيف جوبز كان بيلبس نفس الهدوم علشان يوفر طاقة القرار",
+   "bytes": 29184
+  },
+  {
+   "line": 7,
+   "file": "day18-line007.mp3",
+   "sentence_id": "zh-c2-day18-s07",
+   "zh": "我也在学他，把日常选择固定下来。",
+   "pinyin": "Wǒ yě zài xué tā, bǎ rìcháng xuǎnzé gùdìng xiàlái.",
+   "ar": "أنا كمان بقلده، بثبت اختياراتي اليومية",
+   "bytes": 26688
+  },
+  {
+   "line": 8,
+   "file": "day18-line008.mp3",
+   "sentence_id": "zh-c2-day18-s08",
+   "zh": "比如呢？早餐吃什么也固定？",
+   "pinyin": "Bǐrú ne? Zǎocān chī shénme yě gùdìng?",
+   "ar": "زي إيه؟ حتى الفطار بتثبته؟",
+   "bytes": 23808
+  },
+  {
+   "line": 9,
+   "file": "day18-line009.mp3",
+   "sentence_id": "zh-c2-day18-s09",
+   "zh": "对，一周七天，菜单提前排好。",
+   "pinyin": "Duì, yì zhōu qītiān, càidān tíqián pái hǎo.",
+   "ar": "أيوه، منيو الأسبوع بجهزه من بدري",
+   "bytes": 30912
+  },
+  {
+   "line": 10,
+   "file": "day18-line010.mp3",
+   "sentence_id": "zh-c2-day18-s10",
+   "zh": "听起来有点极端，但确实有道理。",
+   "pinyin": "Tīng qǐlái yǒudiǎn jíduān, dàn quèshí yǒu dàolǐ.",
+   "ar": "الموضوع شكله متطرف، بس فعلا ليه معنى",
+   "bytes": 28992
+  },
+  {
+   "line": 11,
+   "file": "day18-line011.mp3",
+   "sentence_id": "zh-c2-day18-s11",
+   "zh": "重要的事都安排在上午，效率明显高了。",
+   "pinyin": "Zhòngyào de shì dōu ānpái zài shàngwǔ, xiàolǜ míngxiǎn gāo le.",
+   "ar": "الحاجات المهمة بحطها الصبح، وإنتاجيتي زادت واضح",
+   "bytes": 28224
+  },
+  {
+   "line": 12,
+   "file": "day18-line012.mp3",
+   "sentence_id": "zh-c2-day18-s12",
+   "zh": "因为上午的认知资源最充沛。",
+   "pinyin": "Yīnwèi shàngwǔ de rènzhī zīyuán zuì chōngpèi.",
+   "ar": "علشان الموارد الذهنية بتكون أوفر الصبح",
+   "bytes": 23424
+  },
+  {
+   "line": 13,
+   "file": "day18-line013.mp3",
+   "sentence_id": "zh-c2-day18-s13",
+   "zh": "我还发现情绪也会影响决策质量。",
+   "pinyin": "Wǒ hái fāxiàn qíngxù yě huì yǐngxiǎng juécè zhìliàng.",
+   "ar": "وكمان لاحظت إن المزاج بيأثر على جودة القرار",
+   "bytes": 27648
+  },
+  {
+   "line": 14,
+   "file": "day18-line014.mp3",
+   "sentence_id": "zh-c2-day18-s14",
+   "zh": "当然，愤怒时做的决定十有八九会后悔。",
+   "pinyin": "Dāngrán, fènnù shí zuò de juédìng shíyǒu bājiǔ huì hòuhuǐ.",
+   "ar": "أكيد، القرار وقت العصبية غالبا بتندم عليه",
+   "bytes": 30144
+  },
+  {
+   "line": 15,
+   "file": "day18-line015.mp3",
+   "sentence_id": "zh-c2-day18-s15",
+   "zh": "所以重大决定我都会隔夜再做。",
+   "pinyin": "Suǒyǐ zhòngdà juédìng wǒ dōu huì géyè zài zuò.",
+   "ar": "علشان كده القرارات الكبيرة بأجلها لليوم التاني",
+   "bytes": 28608
+  },
+  {
+   "line": 16,
+   "file": "day18-line016.mp3",
+   "sentence_id": "zh-c2-day18-s16",
+   "zh": "这是个好习惯，让潜意识也参与思考。",
+   "pinyin": "Zhèshì ge hǎo xíguàn, ràng qiányìshí yě cānyù sīkǎo.",
+   "ar": "دي عادة حلوة، بتخلي العقل الباطن يفكر كمان",
+   "bytes": 30912
+  },
+  {
+   "line": 17,
+   "file": "day18-line017.mp3",
+   "sentence_id": "zh-c2-day18-s17",
+   "zh": "你呢？有什么避免决策疲劳的妙招？",
+   "pinyin": "Nǐ ne? Yǒu shénme bìmiǎn juécè píláo de miào zhāo?",
+   "ar": "وإنت؟ عندك حيلة ضد إرهاق القرار؟",
+   "bytes": 31104
+  },
+  {
+   "line": 18,
+   "file": "day18-line018.mp3",
+   "sentence_id": "zh-c2-day18-s18",
+   "zh": "我把不重要的决定交给习惯，把重要的留给清醒的时刻。",
+   "pinyin": "Wǒ bǎ bú zhòngyào de juédìng jiāogěi xíguàn, bǎ zhòngyào de liúgěi qīngxǐng de shíkè.",
+   "ar": "بسيب القرارات الصغيرة للعادة، والكبيرة لوقت الصفاء",
+   "bytes": 42624
+  },
+  {
+   "line": 19,
+   "file": "day18-line019.mp3",
+   "sentence_id": "zh-c2-day18-s19",
+   "zh": "说到底，就是要把决策力用在刀刃上。",
+   "pinyin": "Shuō dàodǐ, jiùshì yào bǎ juécè lìyòng zài dāorèn shàng.",
+   "ar": "في الآخر، لازم تصرف طاقة قرارك في المكان الصح",
+   "bytes": 28224
+  },
+  {
+   "line": 20,
+   "file": "day18-line020.mp3",
+   "sentence_id": "zh-c2-day18-s20",
+   "zh": "没错，精力管理比时间管理更根本。",
+   "pinyin": "Méicuò, jīnglì guǎnlǐ bǐ shíjiān guǎnlǐ gèng gēnběn.",
+   "ar": "بالظبط، إدارة الطاقة أعمق من إدارة الوقت",
+   "bytes": 29952
+  }
+ ]
+}
