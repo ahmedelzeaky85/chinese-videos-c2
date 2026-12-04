@@ -1,0 +1,143 @@
+{
+ "level": "c2",
+ "day": 21,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day21-line001.mp3",
+   "sentence_id": "zh-c2-day21-s01",
+   "zh": "亲密关系的基石是信任与尊重。",
+   "pinyin": "Qīnmì guānxì de jīshí shì xìnrèn yǔ zūnzhòng.",
+   "ar": "أساس العلاقة القريبة هو الثقة والاحترام",
+   "bytes": 27072
+  },
+  {
+   "line": 2,
+   "file": "day21-line002.mp3",
+   "sentence_id": "zh-c2-day21-s02",
+   "zh": "真正的倾听是不带评判的接纳。",
+   "pinyin": "Zhēnzhèng de qīngtīng shì bú dài píngpàn de jiēnà.",
+   "ar": "الإصغاء الحقيقي هو التقبل من غير أحكام",
+   "bytes": 26304
+  },
+  {
+   "line": 3,
+   "file": "day21-line003.mp3",
+   "sentence_id": "zh-c2-day21-s03",
+   "zh": "边界感是健康关系的保护伞。",
+   "pinyin": "Biānjiè gǎnshì jiànkāng guānxì de bǎohùsǎn.",
+   "ar": "الشعور بالحدود هو مظلة العلاقات السليمة",
+   "bytes": 27648
+  },
+  {
+   "line": 4,
+   "file": "day21-line004.mp3",
+   "sentence_id": "zh-c2-day21-s04",
+   "zh": "爱不是占有，而是成全。",
+   "pinyin": "Ài bú shì zhànyǒu, érshì chéngquán.",
+   "ar": "الحب مش امتلاك، الحب إنك تتمم التاني",
+   "bytes": 26112
+  },
+  {
+   "line": 5,
+   "file": "day21-line005.mp3",
+   "sentence_id": "zh-c2-day21-s05",
+   "zh": "有效的沟通是化解矛盾的钥匙。",
+   "pinyin": "Yǒu xiào de gōutōng shì huàjiě máodùn de yàoshi.",
+   "ar": "التواصل الفعال مفتاح حل الخلافات",
+   "bytes": 28032
+  },
+  {
+   "line": 6,
+   "file": "day21-line006.mp3",
+   "sentence_id": "zh-c2-day21-s06",
+   "zh": "亲情需要经营，友情需要维护。",
+   "pinyin": "Qīnqíng xūyào jīngyíng, yǒuqíng xūyào wéihù.",
+   "ar": "القرابة محتاجة رعاية، والصداقة محتاجة حفاظ",
+   "bytes": 33408
+  },
+  {
+   "line": 7,
+   "file": "day21-line007.mp3",
+   "sentence_id": "zh-c2-day21-s07",
+   "zh": "情绪稳定是成熟的重要标志。",
+   "pinyin": "Qíngxù wěndìng shì chéngshú de zhòngyào biāozhì.",
+   "ar": "ثبات المزاج علامة مهمة على النضج",
+   "bytes": 25152
+  },
+  {
+   "line": 8,
+   "file": "day21-line008.mp3",
+   "sentence_id": "zh-c2-day21-s08",
+   "zh": "原谅别人，其实是放过自己。",
+   "pinyin": "Yuánliàng biérén, qíshí shì fàngguò zìjǐ.",
+   "ar": "مسامحة الناس في الحقيقة راحة لنفسك",
+   "bytes": 22272
+  },
+  {
+   "line": 9,
+   "file": "day21-line009.mp3",
+   "sentence_id": "zh-c2-day21-s09",
+   "zh": "过度的控制欲会扼杀亲密感。",
+   "pinyin": "Guòdù de kòngzhì yùhuì èshā qīnmì gǎn.",
+   "ar": "السيطرة الزيادة بتخنق القرب",
+   "bytes": 25344
+  },
+  {
+   "line": 10,
+   "file": "day21-line010.mp3",
+   "sentence_id": "zh-c2-day21-s10",
+   "zh": "陪伴是最长情的告白。",
+   "pinyin": "Péibàn shì zuì zhǎng qíng de gàobái.",
+   "ar": "الوجود جنبك هو أصدق اعتراف بالحب",
+   "bytes": 20928
+  },
+  {
+   "line": 11,
+   "file": "day21-line011.mp3",
+   "sentence_id": "zh-c2-day21-s11",
+   "zh": "代沟的本质是经验的差异。",
+   "pinyin": "Dàigōu de běnzhì shì jīngyàn de chāyì.",
+   "ar": "جوهر فجوة الأجيال هو اختلاف التجارب",
+   "bytes": 25344
+  },
+  {
+   "line": 12,
+   "file": "day21-line012.mp3",
+   "sentence_id": "zh-c2-day21-s12",
+   "zh": "感恩的心态能够滋养所有的关系。",
+   "pinyin": "Gǎnēn de xīntài nénggòu zīyǎng suǒyǒu de guānxì.",
+   "ar": "الامتنان بيغذي كل العلاقات",
+   "bytes": 26688
+  },
+  {
+   "line": 13,
+   "file": "day21-line013.mp3",
+   "sentence_id": "zh-c2-day21-s13",
+   "zh": "伤害最深的往往是最亲近的人。",
+   "pinyin": "Shānghài zuì shēn de wǎngwǎng shì zuì qīnjìn de rén.",
+   "ar": "أعمق جرح بييجي من أقرب الناس",
+   "bytes": 31488
+  },
+  {
+   "line": 14,
+   "file": "day21-line014.mp3",
+   "sentence_id": "zh-c2-day21-s14",
+   "zh": "独处的能力与相处的能力同样重要。",
+   "pinyin": "Dúchǔ de nénglì yǔ xiāngchǔ de nénglì tóngyàng zhòngyào.",
+   "ar": "قدرتك تبقى لوحدك مهمة زي قدرتك تعاشر الناس",
+   "bytes": 33984
+  },
+  {
+   "line": 15,
+   "file": "day21-line015.mp3",
+   "sentence_id": "zh-c2-day21-s15",
+   "zh": "真正的友谊经得起时间和距离的考验。",
+   "pinyin": "Zhēnzhèng de yǒuyì jīngdeqǐ shíjiān hé jùlí de kǎoyàn.",
+   "ar": "الصداقة الحقيقية بتصمد قدام الزمن والمسافة",
+   "bytes": 30528
+  }
+ ]
+}

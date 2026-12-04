@@ -1,0 +1,143 @@
+{
+ "level": "c2",
+ "day": 23,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day23-line001.mp3",
+   "sentence_id": "zh-c2-day23-s01",
+   "zh": "投资的本质是今天的钱为明天工作。",
+   "pinyin": "Tóuzī de běnzhì shì jīntiān de qián wèi míngtiān gōngzuò.",
+   "ar": "جوهر الاستثمار إن فلوس النهارده تشتغل لبكرة",
+   "bytes": 28224
+  },
+  {
+   "line": 2,
+   "file": "day23-line002.mp3",
+   "sentence_id": "zh-c2-day23-s02",
+   "zh": "风险与收益永远成正比。",
+   "pinyin": "Fēngxiǎn yǔ shōuyì yǒngyuǎn chéngzhèngbǐ.",
+   "ar": "المخاطرة والعايد دايما طالعين مع بعض",
+   "bytes": 22848
+  },
+  {
+   "line": 3,
+   "file": "day23-line003.mp3",
+   "sentence_id": "zh-c2-day23-s03",
+   "zh": "复利是世界第八大奇迹。",
+   "pinyin": "Fùlì shì shìjiè dì bā dà qíjì.",
+   "ar": "الفايدة المركبة أعجوبة الدنيا التامنة",
+   "bytes": 25152
+  },
+  {
+   "line": 4,
+   "file": "day23-line004.mp3",
+   "sentence_id": "zh-c2-day23-s04",
+   "zh": "不要把所有的鸡蛋放在一个篮子里。",
+   "pinyin": "Búyào bǎ suǒyǒu de jīdàn fàngzài yì ge lánzi lǐ.",
+   "ar": "متحطش كل البيض في سلة واحدة",
+   "bytes": 27648
+  },
+  {
+   "line": 5,
+   "file": "day23-line005.mp3",
+   "sentence_id": "zh-c2-day23-s05",
+   "zh": "市场恐慌时，往往是最好的买入时机。",
+   "pinyin": "Shìchǎng kǒnghuāng shí, wǎngwǎng shì zuìhǎo de mǎirù shíjī.",
+   "ar": "وقت ذعر السوق غالبا أحسن وقت للشرا",
+   "bytes": 32448
+  },
+  {
+   "line": 6,
+   "file": "day23-line006.mp3",
+   "sentence_id": "zh-c2-day23-s06",
+   "zh": "投机与投资只有一线之隔。",
+   "pinyin": "Tóujī yǔ tóuzī zhǐyǒu yí xiàn zhīgé.",
+   "ar": "المضاربة والاستثمار بينهم شعرة",
+   "bytes": 30912
+  },
+  {
+   "line": 7,
+   "file": "day23-line007.mp3",
+   "sentence_id": "zh-c2-day23-s07",
+   "zh": "财务自由的核心是被动收入覆盖支出。",
+   "pinyin": "Cáiwù zìyóu de héxīn shì bèidòng shōurù fùgài zhīchū.",
+   "ar": "سر الحرية المالية إن الدخل السلبي يغطي المصروف",
+   "bytes": 33024
+  },
+  {
+   "line": 8,
+   "file": "day23-line008.mp3",
+   "sentence_id": "zh-c2-day23-s08",
+   "zh": "时间是最好的投资伙伴。",
+   "pinyin": "Shíjiān shì zuìhǎo de tóuzī huǒbàn.",
+   "ar": "الوقت أحسن شريك في الاستثمار",
+   "bytes": 23232
+  },
+  {
+   "line": 9,
+   "file": "day23-line009.mp3",
+   "sentence_id": "zh-c2-day23-s09",
+   "zh": "贪婪和恐惧是市场永恒的主题。",
+   "pinyin": "Tānlán hé kǒngjù shì shìchǎng yǒnghéng de zhǔtí.",
+   "ar": "الطمع والخوف موضوع السوق الأبدي",
+   "bytes": 30144
+  },
+  {
+   "line": 10,
+   "file": "day23-line010.mp3",
+   "sentence_id": "zh-c2-day23-s10",
+   "zh": "投资自己，是回报率最高的投资。",
+   "pinyin": "Tóuzī zìjǐ, shì huíbàolǜ zuì gāo de tóuzī.",
+   "ar": "الاستثمار في نفسك أعلى عايد ممكن",
+   "bytes": 27264
+  },
+  {
+   "line": 11,
+   "file": "day23-line011.mp3",
+   "sentence_id": "zh-c2-day23-s11",
+   "zh": "通货膨胀是财富无声的窃贼。",
+   "pinyin": "Tōnghuò péngzhàng shì cáifù wúshēng de qièzéi.",
+   "ar": "التضخم حرامي الثروة الصامت",
+   "bytes": 28224
+  },
+  {
+   "line": 12,
+   "file": "day23-line012.mp3",
+   "sentence_id": "zh-c2-day23-s12",
+   "zh": "长期持有优质资产胜过频繁交易。",
+   "pinyin": "Chángqī chíyǒu yōuzhì zīchǎn shèngguò pínfán jiāoyì.",
+   "ar": "الاحتفاظ بالأصول الكويسة طويلا أحسن من البيع والشرا على طول",
+   "bytes": 31488
+  },
+  {
+   "line": 13,
+   "file": "day23-line013.mp3",
+   "sentence_id": "zh-c2-day23-s13",
+   "zh": "杠杆能放大收益，也能放大亏损。",
+   "pinyin": "Gànggǎn néng fàngdà shōuyì, yě néng fàngdà kuīsǔn.",
+   "ar": "الرافعة بتكبر المكسب وبتكبر الخسارة",
+   "bytes": 27072
+  },
+  {
+   "line": 14,
+   "file": "day23-line014.mp3",
+   "sentence_id": "zh-c2-day23-s14",
+   "zh": "理财的第一步是记账和预算。",
+   "pinyin": "Lǐcái de dì yībù shì jìzhàng hé yùsuàn.",
+   "ar": "أول خطوة في إدارة الفلوس هي التسجيل والميزانية",
+   "bytes": 25728
+  },
+  {
+   "line": 15,
+   "file": "day23-line015.mp3",
+   "sentence_id": "zh-c2-day23-s15",
+   "zh": "财富的积累靠的不是运气，而是纪律。",
+   "pinyin": "Cáifù de jīlěi kào de bú shì yùnqì, érshì jìlǜ.",
+   "ar": "تكوين الثروة مش بالحظ، بالانضباط",
+   "bytes": 29184
+  }
+ ]
+}

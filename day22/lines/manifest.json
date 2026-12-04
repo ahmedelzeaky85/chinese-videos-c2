@@ -1,0 +1,143 @@
+{
+ "level": "c2",
+ "day": 22,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day22-line001.mp3",
+   "sentence_id": "zh-c2-day22-s01",
+   "zh": "城市不只是建筑的集合，更是生活的容器。",
+   "pinyin": "Chéngshì bù zhǐshì jiànzhù de jíhé, gèng shì shēnghuó de róngqì.",
+   "ar": "المدينة مش بس مجموعة مباني، دي إناء الحياة",
+   "bytes": 35328
+  },
+  {
+   "line": 2,
+   "file": "day22-line002.mp3",
+   "sentence_id": "zh-c2-day22-s02",
+   "zh": "老城区的改造应当留住城市的记忆。",
+   "pinyin": "Lǎochéngqū de gǎizào yīngdāng liúzhù chéngshì de jìyì.",
+   "ar": "تطوير الأحياء القديمة لازم يحافظ على ذاكرة المدينة",
+   "bytes": 26304
+  },
+  {
+   "line": 3,
+   "file": "day22-line003.mp3",
+   "sentence_id": "zh-c2-day22-s03",
+   "zh": "摩天大楼的高度不等于城市的高度。",
+   "pinyin": "Mótiān dàlóu de gāodù bù děngyú chéngshì de gāodù.",
+   "ar": "علو ناطحات السحاب مش هو علو المدينة",
+   "bytes": 28032
+  },
+  {
+   "line": 4,
+   "file": "day22-line004.mp3",
+   "sentence_id": "zh-c2-day22-s04",
+   "zh": "好的城市规划应当以人为本。",
+   "pinyin": "Hǎo de chéngshì guīhuà yīngdāng yǐrén wèiběn.",
+   "ar": "التخطيط العمراني الكويس لازم يكون في خدمة الإنسان",
+   "bytes": 27072
+  },
+  {
+   "line": 5,
+   "file": "day22-line005.mp3",
+   "sentence_id": "zh-c2-day22-s05",
+   "zh": "公共空间是城市文明的客厅。",
+   "pinyin": "Gōnggòng kōngjiān shì chéngshì wénmíng de kètīng.",
+   "ar": "الأماكن العامة هي صالون حضارة المدينة",
+   "bytes": 25344
+  },
+  {
+   "line": 6,
+   "file": "day22-line006.mp3",
+   "sentence_id": "zh-c2-day22-s06",
+   "zh": "交通拥堵反映的是规划的短视。",
+   "pinyin": "Jiāotōng yōngdǔ fǎnyìng de shì guīhuà de duǎnshì.",
+   "ar": "زحمة المرور بتعكس قصر نظر التخطيط",
+   "bytes": 26112
+  },
+  {
+   "line": 7,
+   "file": "day22-line007.mp3",
+   "sentence_id": "zh-c2-day22-s07",
+   "zh": "历史建筑是城市不可替代的灵魂。",
+   "pinyin": "Lìshǐ jiànzhù shì chéngshì bù kě tìdài de línghún.",
+   "ar": "المباني التاريخية هي روح المدينة اللي مبتتعوضش",
+   "bytes": 31104
+  },
+  {
+   "line": 8,
+   "file": "day22-line008.mp3",
+   "sentence_id": "zh-c2-day22-s08",
+   "zh": "城市的温度体现在对弱势群体的关怀上。",
+   "pinyin": "Chéngshì de wēndù tǐxiàn zài duì ruòshì qúntǐ de guānhuái shàng.",
+   "ar": "دفء المدينة بيبان في اهتمامها بالفئات الضعيفة",
+   "bytes": 30912
+  },
+  {
+   "line": 9,
+   "file": "day22-line009.mp3",
+   "sentence_id": "zh-c2-day22-s09",
+   "zh": "千城一面是城市化进程中的一大遗憾。",
+   "pinyin": "Qiānchéng yí miàn shì chéngshìhuà jìnchéng zhōng de yí dà yíhàn.",
+   "ar": "تشابه المدن خسارة كبيرة في طريق التحضر",
+   "bytes": 31872
+  },
+  {
+   "line": 10,
+   "file": "day22-line010.mp3",
+   "sentence_id": "zh-c2-day22-s10",
+   "zh": "绿地是城市的肺，不可或缺。",
+   "pinyin": "Lǜdì shì chéngshì de fèi, bù kěhuòquē.",
+   "ar": "المساحات الخضرا رئة المدينة، مينفعش نستغنى عنها",
+   "bytes": 27072
+  },
+  {
+   "line": 11,
+   "file": "day22-line011.mp3",
+   "sentence_id": "zh-c2-day22-s11",
+   "zh": "智慧城市的关键不是技术，而是服务。",
+   "pinyin": "Zhìhuì chéngshì de guānjiàn bú shì jìshù, érshì fúwù.",
+   "ar": "سر المدينة الذكية مش التكنولوجيا، هو الخدمة",
+   "bytes": 30912
+  },
+  {
+   "line": 12,
+   "file": "day22-line012.mp3",
+   "sentence_id": "zh-c2-day22-s12",
+   "zh": "建筑应当与自然对话，而不是征服自然。",
+   "pinyin": "Jiànzhù yīngdāng yǔ zìrán duì huà, ér bú shì zhēngfú zìrán.",
+   "ar": "العمارة لازم تحاور الطبيعة مش تتغلب عليها",
+   "bytes": 33024
+  },
+  {
+   "line": 13,
+   "file": "day22-line013.mp3",
+   "sentence_id": "zh-c2-day22-s13",
+   "zh": "社区营造比房屋建设更重要。",
+   "pinyin": "Shèqū yíngzào bǐ fángwū jiànshè gèng zhòngyào.",
+   "ar": "بناء المجتمع أهم من بناء العماير",
+   "bytes": 28224
+  },
+  {
+   "line": 14,
+   "file": "day22-line014.mp3",
+   "sentence_id": "zh-c2-day22-s14",
+   "zh": "城市的魅力在于它的多样性。",
+   "pinyin": "Chéngshì de mèilì zài yú tā de duōyàngxìng.",
+   "ar": "سحر المدينة في تنوعها",
+   "bytes": 23424
+  },
+  {
+   "line": 15,
+   "file": "day22-line015.mp3",
+   "sentence_id": "zh-c2-day22-s15",
+   "zh": "步行友好是衡量城市品质的重要标尺。",
+   "pinyin": "Bùxíng yǒuhǎo shì héngliáng chéngshì pǐnzhì de zhòngyào biāochǐ.",
+   "ar": "صداقة المشاة ميزان مهم لجودة المدينة",
+   "bytes": 29952
+  }
+ ]
+}
